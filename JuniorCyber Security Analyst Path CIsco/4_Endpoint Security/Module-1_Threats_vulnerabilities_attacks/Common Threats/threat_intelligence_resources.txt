@@ -1,0 +1,10 @@
+DARK WEB
+
+Indicator of compromise (IOC)
+IOCs such as malware signatures or domain names provide evidence of security breaches and details about them
+
+Automated Indicator Sharing (AIS)
+
+Automated Indicator Sharing (AIS), a Cybersecurity and Infrastructure Security Agency (CISA) capability, enables the real-time exchange of 
+cybersecurity threat indicators using a standardized and structured language called Structured Threat Information Expression (STIX) and 
+Trusted Automated Exchange of Intelligence Information (TAXII).

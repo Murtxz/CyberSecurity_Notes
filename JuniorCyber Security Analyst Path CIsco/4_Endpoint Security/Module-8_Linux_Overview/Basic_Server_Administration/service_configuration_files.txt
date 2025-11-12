@@ -1,0 +1,7 @@
+In Linux, services are managed using configuration files. Common options in configuration files are port number, location of the hosted 
+resources, and client authorization details. When the service starts, it looks for its configuration files, loads them into memory, and adjusts 
+itself according to the settings in the files. Configuration file modifications often require restarting the service before the changes take 
+effect.
+
+Because services often require superuser privileges to run, service configuration files often require superuser privileges to edit.
+

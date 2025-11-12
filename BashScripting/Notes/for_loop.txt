@@ -1,0 +1,24 @@
+#SYNTAX : 
+for i in 1 2 3 4 5
+do
+	echo "number is $i"
+done
+
+#other ways to write for loop
+for j in james gunn  // will iterate through each word of a string
+for p in {1..20}	// will iterate through specified range
+
+for item in $(command) // EX: for i in $(cat file_name.txt/$FILE{variable})
+do
+	echo "$item"
+done
+
+#for loop with arrays
+define array first
+arr=(1 2 4 hello)
+length=${#arr[*]}
+#for loop can also be used like other programming languages
+for((i=0;i<$length;i++)) #double parentheses used for arithmetic operators.
+do
+	echo "value : ${arr[$i]}"
+done

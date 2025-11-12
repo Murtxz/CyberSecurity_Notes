@@ -1,0 +1,28 @@
+Mitigating Access Attacks
+Several techniques are available for mitigating access attacks. These include strong password security, principle of minimum trust, cryptography, 
+and applying operating system and application patches.
+*****
+A surprising number of access attacks are carried out through simple password guessing or brute-force dictionary attacks against passwords. To 
+defend against this, create and enforce a strong authentication policy which includes:
+
+Use strong passwords -Strong passwords are at least eight characters and contain uppercase letters, lowercase letters, numbers, and 
+special characters.
+
+Disable accounts after a specified number of unsuccessful logins has occurred -This practice helps to prevent continuous password attempts.
+
+The network should also be designed using the principle of minimum trust. This means that systems should not use one another unnecessarily. For 
+example, if an organization has a trusted server that is used by untrusted devices, such as web servers, the trusted server should not trust the
+untrusted devices unconditionally.
+*****
+
+
+Cryptography is a critical component of any modern secure network. Using encryption for remote access to a network is recommended. Routing 
+protocol traffic should also be encrypted. The more that traffic is encrypted, the fewer opportunities hackers have for intercepting data with 
+man-in-the-middle attacks.
+
+The use of encrypted or hashed authentication protocols, along with a strong password policy, greatly reduces the probability of successful 
+access attacks.
+
+Finally, educate employees about the risks of social engineering, and develop strategies to validate identities over the phone, via email, or in 
+person. Multifactor authentication (MFA) has become increasingly common. In this approach, authentication requires two or more independent means 
+of verification

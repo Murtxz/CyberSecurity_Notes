@@ -1,0 +1,30 @@
+At the time of this writing, devices that support WPA3 authentication were not readily available. However, WPA2 is no longer considered secure. 
+WPA3, if available, is the recommended 802.11 authentication method. WPA3 includes four features:
+
+WPA3-Personal
+WPA3-Enterprise
+Open Networks
+Internet of Things (IoT) Onboarding
+
+
+WPA3-Personal
+In WPA2-Personal, threat actors can listen in on the “handshake” between a wireless client and the AP and use a brute force attack to try and 
+guess the PSK. WPA3-Personal thwarts this attack by using Simultaneous Authentication of Equals (SAE), a feature specified in the 
+IEEE 802.11-2016. The PSK is never exposed, making it impossible for the threat actor to guess.
+
+WPA3-Enterprise
+WPA3-Enterprise still uses 802.1X/EAP authentication. However, it requires the use of a 192-bit cryptographic suite and eliminates the mixing of 
+security protocols for previous 802.11 standards. WPA3-Enterprise adheres to the Commercial National Security Algorithm (CNSA) Suite which is 
+commonly used in high security Wi-Fi networks.
+
+Open Networks
+Open networks in WPA2 send user traffic in unauthenticated, clear text. In WPA3, open or public Wi-Fi networks still do not use any 
+authentication. However, they do use Opportunistic Wireless Encryption (OWE) to encrypt all wireless traffic.
+
+IoT Onboarding
+Although WPA2 included Wi-Fi Protected Setup (WPS) to quickly onboard devices without configuring them first, WPS is vulnerable to a variety of 
+attacks and is not recommended. Furthermore, IoT devices are typically headless, meaning they have no built-in GUI for configuration, and needed 
+any easy way to get connected to the wireless network. The Device Provisioning Protocol (DPP) was designed to address this need. Each headless 
+device has a hardcoded public key. The key is typically stamped on the outside of the device or its packaging as a Quick Response (QR) code. 
+The network administrator can scan the QR code and quickly onboard the device. Although not strictly part of the WPA3 standard, DPP will replace 
+WPS over time.

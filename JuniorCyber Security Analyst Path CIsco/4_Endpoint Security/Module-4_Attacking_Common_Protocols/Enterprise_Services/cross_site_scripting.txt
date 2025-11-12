@@ -1,0 +1,26 @@
+Cross-Site Scripting
+
+Not all attacks are initiated from the server side. Cross-Site Scripting (XSS) is where web pages that are executed on the client-side, within 
+their own web browser, are injected with malicious scripts. These scripts can be used by Visual Basic, JavaScript, and others to access a 
+computer, collect sensitive information, or deploy more attacks and spread malware. As with SQL injection, this is often due to the attacker 
+posting content to a trusted website with a lack of input validation. Future visitors to the trusted web site will be exposed to the content 
+provided by the attacker.
+
+
+These are the two main types of XSS:
+
+Stored (persistent) -This is permanently stored on the infected server and is received by all visitors to the infected page.
+
+Reflected (non-persistent) -This only requires that the malicious script is located in a link and visitors must click the infected link to 
+become infected.
+
+
+
+These are some ways to prevent or reduce XSS attacks:
+
+Be sure that web application developers are aware of XSS vulnerabilities and how to avoid them.
+Use an IPS implementation to detect and prevent malicious scripts.
+Use a web proxy to block malicious sites.
+Use a service such as Cisco Umbrella to prevent users from navigating to web sites that are known to be malicious.
+As with all other security measures, be sure to educate end users. Teach them to identify phishing attacks and notify infosec personnel when 
+they are suspicious of anything security-related.

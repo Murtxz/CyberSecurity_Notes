@@ -1,0 +1,34 @@
+this was a very tricky level
+we were again given a data.txt file and the password was in that file 
+the catch was that the password was the only line in the text file which occured
+only once rest occured twice or thrice meaning they were duplicates.
+so we had to use the sort,uniq and grep command and also use piping and redirecting
+operators to get the password
+
+first we got all the duplicate values from the data.txt file :
+sort data.txt | uniq -d
+
+sort sorts the data which is duplicate BUT IT SHOULD BE CONSECUTIVE : 
+NIGGER
+NIGGER
+NIGGER
+this will be detected as duplicates but not:
+NIGGER
+GAY
+NIGGER
+this wont be.... thats why we use sort first to sort all the duplicates first
+and then we use uniq -d to to get all the duplicate values.
+now we use -v option from grep which excludes the provided data and returns the
+value which is not given in the input in our case the duplicate lines.
+
+final command:
+grep -v -f <(sort data.txt|uniq -d) data.txt
+here the function in the bracket"()" gives a temporary file which grep uses as a word list and then we write data.txt 
+at the end to tell it to search it in this temporary file. 
+
+password for level 9 : 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+
+the easier way to do this was : just sort the data file first and get the unique 
+value using uniq:
+sort data.txt | uniq -u
+this would give the same result and is way easier and simple.

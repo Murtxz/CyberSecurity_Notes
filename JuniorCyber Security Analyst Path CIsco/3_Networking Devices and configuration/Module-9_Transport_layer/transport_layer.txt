@@ -1,0 +1,22 @@
+the transport layer is the link between the application layer and the lower layers that are responsible for network transmission.
+The transport layer includes two protocols:
+
+Transmission Control Protocol (TCP)
+User Datagram Protocol (UDP)
+
+
+transport layer responsibilities:
+
+
+Tracking Individual Conversations
+Segmenting Data and Reassembling Segments
+Add Header Information :  header information is used by the receiving host to reassemble the blocks of data into a complete data stream for 
+			  the receiving application layer program.
+
+Identifying the Applications
+Conversation Multiplexing : the transport layer uses segmentation and multiplexing to enable different communication conversations to be 
+			    interleaved on the same network.
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Transport layer protocols specify how to transfer messages between hosts, and are responsible for managing reliability requirements of a 
+conversation. The transport layer includes the TCP and UDP protocols.

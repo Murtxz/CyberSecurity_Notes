@@ -1,0 +1,16 @@
+Memory Allocation and Handles
+
+A computer works by storing instructions in RAM until the CPU processes them. The virtual address space for a process is the set of virtual 
+addresses that the process can use. The virtual address is not the actual physical location in memory, but an entry in a page table that is used 
+to translate the virtual address into the physical address.
+
+Each process in a 32-bit Windows computer supports a virtual address space that enables addressing up to 4 gigabytes. Each process in a 64-bit 
+Windows computer supports a virtual address space of 8 terabytes.
+
+Each user space process runs in a private address space, separate from other user space processes. When the user space process needs to access 
+kernel resources, it must use a process handle. This is because the user space process is not allowed to directly access these kernel resources. 
+The process handle provides the access needed by the user space process without a direct connection to it.
+
+A powerful tool for viewing memory allocation is RAMMap, which is shown in the figure. RAMMap is part of the Windows Sysinternals Suite of tools. 
+It can be downloaded from Microsoft. RAMMap provides a wealth of information regarding how Windows has allocated system memory to the kernel, 
+processes, drivers, and applications.

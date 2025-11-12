@@ -1,0 +1,12 @@
+so we have the password as a rot 13 cipher 
+we needed to use tr command (translate) to translate it into normal text
+
+SYNTAX : tr SET1 SET2
+SET1 gets translated to SET2
+
+command:
+
+cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+
+
+password for level 12 : 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4

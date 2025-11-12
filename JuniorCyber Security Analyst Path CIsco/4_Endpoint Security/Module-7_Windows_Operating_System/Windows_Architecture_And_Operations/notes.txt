@@ -1,0 +1,26 @@
+A hardware abstraction layer (HAL) is software that handles all of the communication between the hardware and the kernel. The kernel is the core 
+of the operating system and has control over the entire computer. It handles all of the input and output requests, memory, and all of the 
+peripherals connected to the computer.
+
+In some instances, the kernel still communicates with the hardware directly, so it is not completely independent of the HAL. The HAL also needs 
+the kernel to perform some functions.
+
+
+there are two different modes in which a CPU operates when the computer has Windows installed: the user mode and the kernel mode.
+
+Installed applications run in user mode, and operating system code runs in kernel mode. Code that is executing in kernel mode has unrestricted 
+access to the underlying hardware and is capable of executing any CPU instruction. Kernel mode code also can reference any memory address 
+directly. Generally reserved for the most trusted functions of the OS, crashes in code running in kernel mode stop the operation of the entire 
+computer. Conversely, programs such as user applications, run in user mode and have no direct access to hardware or memory locations. User mode 
+code must go through the operating system to access hardware resources. Because of the isolation provided by user mode, crashes in user mode are 
+restricted to the application only and are recoverable. Most of the programs in Windows run in user mode. Device drivers, pieces of software 
+that allow the operating system and a device to communicate, may run in either kernel or user mode, depending on the driver.
+
+All of the code that runs in kernel mode uses the same address space. Kernel-mode drivers have no isolation from the operating system. If an 
+error occurs with the driver running in kernel mode, and it writes to the wrong address space, the operating system or another kernel-mode 
+driver could be adversely affected. In this respect, the driver might crash, causing the entire operating system to crash.
+
+When user mode code runs, it is granted its own restricted address space by the kernel, along with a process created specifically for the 
+application. The reason for this functionality is mainly to prevent applications from changing operating system code that is running at the same 
+time. By having its own process, that application has its own private address space, rendering other applications unable to modify the data in 
+it. This also helps to prevent the operating system and other applications from crashing if that application crashes.

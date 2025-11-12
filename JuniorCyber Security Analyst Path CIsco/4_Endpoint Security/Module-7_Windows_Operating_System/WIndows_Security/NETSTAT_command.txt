@@ -1,0 +1,34 @@
+NETSTAT Command
+When malware is present in a computer, it will often open communication ports on the host to send and receive data. The netstat command can be 
+used to look for inbound or outbound connections that are not authorized. When used on its own, the netstat command will display all of the 
+active TCP connections.
+
+
+EVENT VIEWER::
+
+Windows Event Viewer logs the history of application, security, and system events. These log files are a valuable troubleshooting tool because 
+they provide information necessary to identify a problem. To open the Event Viewer, search for it and click the program icon.
+
+Windows includes two categories of event logs: Windows Logs, and Application and Services Logs. Each of these categories has multiple log types. 
+Events that are displayed in these logs have a level: information, warning, error, or critical. They also have the date and time that the event 
+occurred, along with the source of the event and an ID which relates to that type of event.
+
+It is also possible to create a custom view. This is useful when looking for certain types of events, finding events that happened during a 
+certain time period, displaying events of a certain level, and many other criteria. There is a built-in custom view called Administrative Events 
+that shows all critical, error, and warning events from all of the administrative logs. This is a good view to start with when trying to 
+troubleshoot a problem.
+
+Security event logs are found under Windows Logs. They use event IDs to identify the type of event.
+
+
+
+LOCAL SECURITY POLICY::
+
+A security policy is a set of objectives that ensures the security of a network, the data, and the computer systems in an organization. The 
+security policy is a constantly evolving document based on changes in technology, business, and employee requirements.
+
+In most networks that use Windows computers, Active Directory is configured with Domains on a Windows Server. Windows computers join the domain. 
+The administrator configures a Domain Security Policy that applies to all computers that join the domain. Account policies are automatically set 
+when a user logs in to a computer that is a member of a domain. Windows Local Security Policy, shown in the figure, can be used for stand-alone 
+computers that are not part of an Active Directory domain. To open the Local Security Policy applet, search for Local Security Policy and click
+the program.

@@ -1,0 +1,8 @@
+1.Script should only be executed as a root user else exit with status 1 and error message
+2.script will have 2 arguments : i)username ii)comments
+3.autogenerate a strong password for the user
+4.if the script is executed successfully display the following information:
+	i)username
+       ii)Password
+      iii)host
+

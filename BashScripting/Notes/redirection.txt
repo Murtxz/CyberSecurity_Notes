@@ -1,0 +1,9 @@
+#if you wanna redirect something to a file USE >, >>
+
+ping -c 1 > connection.log
+
+if you dont want to print an output just redirect the output to /dev/null
+
+cd / &>/dev/null	
+#/dev/null is like a void and whatever you redirect there ceases to exist.
+# &> is used to direct output.

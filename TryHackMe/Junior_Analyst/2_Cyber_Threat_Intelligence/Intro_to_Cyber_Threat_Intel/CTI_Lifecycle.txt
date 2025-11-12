@@ -1,0 +1,37 @@
+STEP 1
+DIRECTION : Defining the mission
+
+1.Primary asset: (database,server,application etc) [could be anything valuable]
+2.Business risk: the ammount of loss the company has to suffer
+3.available controls: firewalls and edr's etc
+4.initial CTI goal:  Could be anything like blocking certain ips and domains before they can interact with the network.
+
+
+STEP 2
+COLLECTION : Assembling the Raw Material
+
+
+STEP 3
+PROCESSING : Normalising and correlating the data
+
+Raw feeds never align perfectly, and artefacts may arrive in mixed formats. To correct this, threat intel will need to be normalised and 
+correlated. Normalising ensures threat data from various sources is standardised into a standard format for consistent analysis. Correlation 
+involves identifying connections and links between data from different sources and threats. It can also help identify contradictions, such as 
+having a benign tag in one's history versus a malicious label in new data today.
+
+
+STEP 4
+ANALYSIS : Turning Information Into Judgement
+
+Blocking every indicator or artefact suspected of being malicious may create room for false positives. We would need to evaluate the relevance 
+and matching between the intel gathered and the current status of the investigation. This results in providing answers to the questions in Phase 1
+
+
+STEP 5
+DISSEMINATION : Getting Intelligence to the Right Consumers
+
+
+STEP 6
+FEEDBACK : Measuring and refining the cycle
+
+

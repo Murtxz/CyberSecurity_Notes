@@ -1,0 +1,21 @@
+Objective :
+
+in the given directory, if you find files more than a given size, or files older than a specific time period.
+we need to compress those files and move them into an archive folder.
+
+
+STEPS:
+
+1.provide the path of the directory
+2.check if the directory is present or not
+3.create 'archive folder' if it doesnt already exist
+4.find all the files with size more than 20mb
+5.compress each file
+6.move the compressed files in the 'archive folder'
+7.make a cron job to run the script every day at a specific time.
+
+
+crontab format:
+30 15 * * * /home/murtxz/Desktop/CyberSecurity/BashScripting/Projects/Log_Archive/archiver.sh
+
+this will execute the script everyday at 3:30 pm.

@@ -1,0 +1,26 @@
+NetFlow is a Cisco IOS technology that provides statistics on packets flowing through a Cisco router or multilayer switch. While SNMP attempts 
+to provide a very wide range of network management features and options, NetFlow is focused on providing statistics on IP packets flowing 
+through network devices.
+
+NetFlow provides data to enable network and security monitoring, network planning, traffic analysis to include identification of network 
+bottlenecks, and IP accounting for billing purposes.
+
+NetFlow can monitor that application connection, tracking byte and packet counts for that individual application flow. It then pushes the 
+statistics over to an external server called a NetFlow collector.
+
+NetFlow technology has seen several generations that provide more sophistication in defining traffic flows, but “original NetFlow” distinguished 
+flows using a combination of seven fields. Should one of these fields vary in value from another packet, the packets could be safely determined 
+to be from different flows:
+
+Source IP address
+Destination IP address
+Source port number
+Destination port number
+Layer 3 protocol type
+Type of Service (ToS) marking
+Input logical interface
+
+The first four of the fields NetFlow uses to identify a flow should be familiar. The source and destination IP addresses, plus the source and 
+destination ports, identify the connection between source and destination application. The Layer 3 protocol type identifies the type of header 
+that follows the IP header (usually TCP or UDP, but other options include ICMP). The ToS byte in the IPv4 header holds information about how 
+devices should apply quality of service (QoS) rules to the packets in that flow.

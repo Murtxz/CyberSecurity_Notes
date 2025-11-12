@@ -1,0 +1,28 @@
+Run as Administrator
+As a security best practice, it is not advisable to log on to Windows using the Administrator account or an account with administrative 
+privileges. This is because any program that is executed while logged on with those privileges will inherit administrative privileges. Malware 
+that has administrative privile
+
+The Guests account should not be enabled. The guest account does not have a password associated with it because it is created when a computer is 
+going to be used by many different people who do not have accounts on the computer. Each time the guest account logs on, a default environment is 
+provided to them with limited privileges.
+
+
+GROUPS::
+
+Windows uses groups. A group will have a name and a specific set of permissions associated with it. When a user is placed into a group, the 
+permissions of that group are given to that user. A user can be placed into multiple groups to be provided with many different permissions. When 
+the permissions overlap, certain permissions, like “explicitly deny” will override the permission provided by a different group. There are many 
+different user groups built into Windows that are used for specific tasks. For example, the Performance Log Users group allows members to schedule 
+logging of performance counters and collect logs either locally or remotely. Local users and groups are managed with the lusrmgr.msc control 
+panel applet,
+
+DOMAINS::
+
+In addition to groups, Windows can also use domains to set permissions. A domain is a type of network service where all of the users, groups, 
+computers, peripherals, and security settings are stored on and controlled by a database. This database is stored on special computers or groups 
+of computers called domain controllers (DCs). Each user and computer on the domain must authenticate against the DC to logon and access network 
+resources. The security settings for each user and each computer are set by the DC for each session. Any setting supplied by the DC defaults to 
+the local computer or user account setting.
+
+

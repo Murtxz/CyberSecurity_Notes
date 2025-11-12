@@ -1,0 +1,36 @@
+Six possible meta-features can be added to the Diamond Model. Meta-features are not required, but they can add some valuable information or 
+intelligence to the Diamond Model.
+
+Timestamp - is the date and time of the event. Each event can be recorded with a date and time that it occurred, such as 2021-09-12 02:10:12.136. 
+The timestamp can include when the event started and stopped. Timestamps are essential to help determine the patterns and group the malicious 
+activity. For example, if the intrusion or breach happened at 3 am in the United States, it might be possible that the attack was carried out 
+from a specific country with a different time zone and standard business hours. 
+
+Phase - these are the phases of an intrusion, attack, or breach. According to the Diamond Model creators and the Axiom 4, 
+"Every malicious activity contains two or more phases which must be successfully executed in succession to achieve the desired result." 
+Malicious activities do not occur as single events, but rather as a sequence of events. A great example can be the Cyber Kill Chain developed 
+by Lockheed Martin
+
+Result - While the results and post-conditions of an adversary’s operations will not always be known or have a high confidence value when they 
+are known, they are helpful to capture. It is crucial to capture the results and post-conditions of an adversary's operations, but sometimes 
+they might not always be known. The event results can be labelled as "success," "failure," or "unknown." The event results can also be related 
+to the CIA (confidentiality, integrity, and availability) triad, such as Confidentiality Compromised, Integrity Compromised, and Availability 
+Compromised. Another approach can also be documenting all of the post-conditions resulting from the event, for example, 
+information gathered in the reconnaissance stage or successful passwords/sensitive data exfiltration.
+
+Direction - This meta-feature helps describe host-based and network-based events and represents the direction of the intrusion attack. The 
+Diamond Model of Intrusion Analysis defines seven potential values for this meta-feature: Victim-to-Infrastructure, Infrastructure-to-Victim, 
+Infrastructure-to-Infrastructure, Adversary-to-Infrastructure, Infrastructure-to-Adversary, Bidirectional or Unknown.
+
+Methodology - This meta-feature will allow an analyst to describe the general classification of intrusion, for example, phishing, DDoS, 
+breach, port scan, etc. 
+
+Resources - According to the Diamond Model, every intrusion event needs one or more external resources to be satisfied to succeed. Examples of 
+the resources can include the following: software (e.g., operating systems, virtualization software, or Metasploit framework), knowledge 
+(e.g., how to use Metasploit to execute the attack and run the exploit), information (e.g., a username/password to masquerade), hardware 
+(e.g., servers, workstations, routers), funds (e.g., money to purchase domains), facilities (e.g., electricity or shelter), access 
+(e.g., a network path from the source host to the victim and vice versa, network access from an Internet Service Provider (ISP)).
+
+Technology – the technology meta-feature or component highlights the relationship between the core features: capability and infrastructure. The 
+capability and infrastructure describe how the adversary operates and communicates. A scenario can be a watering-hole attack which is a 
+methodology where the adversary compromises legitimate websites that they believe their targeted victims will visit.

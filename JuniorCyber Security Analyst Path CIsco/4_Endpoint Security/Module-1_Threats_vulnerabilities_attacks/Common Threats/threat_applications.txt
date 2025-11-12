@@ -1,0 +1,7 @@
+Common threats to applications include:
+
+Someone gaining unauthorized access to data centers, computer rooms, wiring closets or systems.
+Server downtime during maintenance periods.
+Network operating system software vulnerabilities.
+Data loss.
+Client-server or web application development vulnerabilities

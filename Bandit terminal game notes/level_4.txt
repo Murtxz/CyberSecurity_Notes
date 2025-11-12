@@ -1,0 +1,5 @@
+this level was a bit confusing i brute forced it, i dont know if it was the right 
+way or not but we had to find a human readable file from a list of 9 files
+i just cat'ted every one of them till i got the password:
+
+password for level 5 is 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw

@@ -1,0 +1,15 @@
+x=10
+y=5   
+Multiply=$x*$y     //this is wrong for arithmetic operations
+echo "$Multiply"		   //output : 10*5
+#Arithmetic Operations
+we use the let command to perform arithmetic operations:
+
+let multiply=$x*$y   	//correct
+echo "$multiply"	//output: 50
+
+# we can use double braces as well to perform arithmetic opns directly : "(())"
+
+echo "multiplication is $(($x*$y))"   ///use $ before the double (())
+				   cus it is treated as a string because of echo ""
+

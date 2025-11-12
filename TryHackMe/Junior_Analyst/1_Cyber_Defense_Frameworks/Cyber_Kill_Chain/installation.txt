@@ -1,0 +1,27 @@
+A persistent backdoor will let the attacker access the system he compromised in the past.
+
+The persistence can be achieved through:
+
+Installing a web shell on the webserver. A web shell is a malicious script written in web development programming languages such as ASP, PHP, 
+or JSP used by an attacker to maintain access to the compromised system. Because of the web shell simplicity and file formatting 
+(.php, .asp, .aspx, .jsp, etc.) can be difficult to detect and might be classified as benign. You may check out this great article released by 
+Microsoft on various web shell attacks.
+
+Installing a backdoor on the victim's machine. For example, the attacker can use Meterpreter to install a backdoor on the victim's machine. 
+Meterpreter is a Metasploit Framework payload that gives an interactive shell from which an attacker can interact with the victim's machine 
+remotely and execute the malicious code.
+
+Creating or modifying Windows services. This technique is known as T1543.003 on MITRE ATT&CK (MITRE ATT&CK® is a knowledge base of adversary 
+tactics and techniques based on real-world scenarios). An attacker can create or modify the Windows services to execute the malicious scripts 
+or payloads regularly as a part of the persistence. An attacker can use the tools like ssc.exe (sc.exe lets you Create, Start, Stop, Query, or 
+Delete any Windows Service) and Reg to modify service configurations. The attacker can also masquerade the malicious payload by 
+using a service name that is known to be related to the Operating System or legitimate software.
+
+Adding the entry to the "run keys" for the malicious payload in the Registry or the Startup Folder. By doing that, the payload will execute 
+each time the user logs in to the computer. According to MITRE ATT&CK, there is a startup folder location for individual user accounts and a 
+system-wide startup folder that will be checked no matter what user account logs in.
+
+
+In this phase, the attacker can also use the Timestomping technique to avoid detection by the forensic investigator and also to make the 
+malware appear as a part of a legitimate program. The timestomping technique lets an attacker modify the file's timestamps, including to 
+modify, access, create and change times.

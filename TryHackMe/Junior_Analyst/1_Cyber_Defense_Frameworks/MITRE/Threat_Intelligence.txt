@@ -1,0 +1,4 @@
+Threat Intelligence (TI)  or Cyber Threat Intelligence (CTI) is the information, or TTPs, attributed to the adversary. By using threat 
+intelligence, as defenders, we can make better decisions regarding the defensive strategy. Large corporations might have an in-house team whose 
+primary objective is to gather threat intelligence for other teams within the organization, aside from using threat intel already readily 
+available. Some of this threat intel can be open source or through a subscription with a vendor, such as CrowdStrike

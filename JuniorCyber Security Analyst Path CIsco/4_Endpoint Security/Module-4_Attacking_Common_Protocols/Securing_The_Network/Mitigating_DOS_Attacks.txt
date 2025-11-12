@@ -1,0 +1,13 @@
+One of the first signs of a DoS attack is a large number of user complaints about unavailable resources or unusually slow network performance. 
+To minimize the number of attacks, a network utilization software package should be running at all times. Network behavior analysis can detect 
+unusual patterns of usage that indicate that a DoS attack is occurring. A means of detecting unusual network behavior should be required by the 
+organization’s network security policy. A network utilization graph showing unusual activity could also indicate a DoS attack.
+
+DoS attacks could be a component of a larger offensive. DoS attacks can lead to problems in the network segments of the computers being attacked. 
+For example, the packet-per-second capacity of a router between the internet and a LAN might be exceeded by an attack, compromising not only the 
+target system but also the network devices that the traffic must pass through. If the attack is conducted on a sufficiently large scale, entire 
+geographical regions of internet connectivity could be compromised.
+
+Historically, many DoS attacks were sourced from spoofed addresses. Cisco routers and switches support a number of antispoofing technologies, 
+such as port security, Dynamic Host Configuration Protocol (DHCP) snooping, IP Source Guard, Dynamic Address Resolution Protocol (DAI) Inspection,
+and access control lists (ACLs).

@@ -1,0 +1,22 @@
+WLANs are half-duplex, shared media configurations. Half-duplex means that only one client can transmit or receive at any given moment. Shared 
+media means that wireless clients can all transmit and receive on the same radio channel. This creates a problem because a wireless client 
+cannot hear while it is sending, which makes it impossible to detect a collision.
+
+
+
+To resolve this problem, WLANs use carrier sense multiple access with collision avoidance (CSMA/CA) as the method to determine how and when to 
+send data on the network. A wireless client does the following:
+
+Listens to the channel to see if it is idle, which means that is senses no other traffic is currently on the channel. The channel is also called 
+the carrier.
+
+Sends a ready to send (RTS) message to the AP to request dedicated access to the network.
+
+Receives a clear to send (CTS) message from the AP granting access to send.
+
+If the wireless client does not receive a CTS message, it waits a random amount of time before restarting the process.
+
+After it receives the CTS, it transmits the data.
+
+All transmissions are acknowledged. If a wireless client does not receive an acknowledgment, it assumes a collision occurred and restarts the 
+process.

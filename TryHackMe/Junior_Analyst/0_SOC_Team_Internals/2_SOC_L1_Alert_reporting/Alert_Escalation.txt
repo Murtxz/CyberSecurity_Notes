@@ -1,0 +1,10 @@
+You should escalate the alerts if:
+
+The alert is an indicator of a major cyberattack requiring deeper investigation or DFIR
+Remediation actions like malware removal, host isolation, or password reset are required
+Communication with customers, partners, management, or law enforcement agencies is required
+You just do not fully understand the alert and need some help from more senior analysts
+
+No matter what the agreements are, L2 will eventually receive the ticket from you, read your report, and contact you in case of any questions. 
+Once everything is clear, the L2 analyst will typically research the alert details further, validate if the alert is indeed a True Positive, 
+communicate with other departments if needed, and, for major incidents, start a formal Incident Response process.

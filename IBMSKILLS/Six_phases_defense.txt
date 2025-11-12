@@ -1,0 +1,19 @@
+the six phases of SANS Defense framework.
+
+Phase 1: Preparation
+In the first phase, preparation, an organization starts planning what it will do when an incident occurs. Typical steps include preparing resources and testing procedures.
+
+Phase 2: Identification
+In the second phase, identification, the security team detects the security event. Then, the team initiates the incident response protocol to investigate further and confirms that the event is an actual security incident, not a false alarm.
+
+Phase 3: Containment
+In the third phase, containment, the security team works to prevent the situation from worsening. Typical steps include segregating networks and shutting down access routes or certain systems.
+
+Phase 4: Eradication
+In the fourth phase, eradication, the security team works to completely remove the presence and impact of the malware or attackers. For example, the team might wipe devices or restore them to safe states. Incomplete eradication often results in malware re-emerging, so eradication efforts must be thorough.
+
+Phase 5: Recovery
+In the fifth phase, recovery, the organization returns to standard operation. Typical steps include removing temporary fixes and restoring certain services.
+
+Phase 6: Reflection
+In the sixth phase, reflection, the security team and relevant parties reflect on the incident’s cause and the response’s effectiveness. Some incident response frameworks referred to this phase as the lessons learned phase. However, the lessons identified phase might be a better title if the organization makes no changes!

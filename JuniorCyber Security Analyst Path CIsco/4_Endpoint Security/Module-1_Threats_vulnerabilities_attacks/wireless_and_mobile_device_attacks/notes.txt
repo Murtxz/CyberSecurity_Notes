@@ -1,0 +1,12 @@
+Grayware is any unwanted application that behaves in an annoying or undesirable manner. And while grayware may not carry any recognizable 
+malware, it may still pose a risk to the user by, for example, tracking your location or delivering unwanted advertising.
+
+Short message service phishing or SMiShing is another tactic used by attackers to trick you. Fake text messages prompt you to visit a malicious 
+website or call a fraudulent phone number, which may result in malware being downloaded onto your device or personal information being shared. 
+
+
+ROGUE ACCESS POINTS:
+A rogue access point is a wireless access point installed on a secure network without explicit authorization. Although it could potentially be 
+set up by a well-intentioned employee looking for a better wireless connection, it also presents an opportunity for attackers looking to 
+gain access to an organization’s network.
+

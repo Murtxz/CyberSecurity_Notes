@@ -1,0 +1,3 @@
+When the device is connected to the network, it can be accessed over the network connection using SSH or Telnet. SSH is the preferred method 
+because it is more secure. When the device is accessed through the network, it is considered a vty connection. The password must be assigned 
+to the vty port. The following configuration is used to enable SSH access to the switch.

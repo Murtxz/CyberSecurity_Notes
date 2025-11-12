@@ -1,0 +1,21 @@
+Traceroute (tracert) is a utility that generates a list of hops that were successfully reached along the path. This list can provide important 
+verification and troubleshooting information. If the data reaches the destination, then the trace lists the interface of every router in 
+the path between the hosts. If the data fails at some hop along the way, the address of the last router that responded to the trace can 
+provide an indication of where the problem or security restrictions are found.
+
+
+Round Trip Time (RTT)
+
+Using traceroute provides round-trip time for each hop along the path and indicates if a hop fails to respond. The round-trip time is the time 
+a packet takes to reach the remote host and for the response from the host to return. An asterisk (*) is used to indicate a lost or unreplied 
+packet.
+
+This information can be used to locate a problematic router in the path or may indicate that the router is configured not to reply. If the 
+display shows high response times or data losses from a particular hop, this is an indication that the resources of the router or its 
+connections may be stressed.
+
+
+IPv4 TTL and IPv6 Hop Limit
+
+Traceroute makes use of a function of the TTL field in IPv4 and the Hop Limit field in IPv6 in the Layer 3 headers, along with the ICMP Time 
+Exceeded message.

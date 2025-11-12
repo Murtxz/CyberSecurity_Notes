@@ -1,0 +1,1 @@
+On a PC, an SSH client such as PuTTY, is used to connect to an SSH server. 

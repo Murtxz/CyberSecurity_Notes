@@ -1,0 +1,10 @@
+so today i finally started to learn about git and github
+and these are my learnings :
+
+GIT : git is a software which is basically a code version checker
+it checks and stores in history whatever the changes have been made to a code or a project.
+
+GITHUB : it is a website where developers can collaborate on projects, share their code, make 
+repositories and showcase their projects.
+
+

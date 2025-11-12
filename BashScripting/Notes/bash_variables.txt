@@ -1,0 +1,5 @@
+BASH VARIABLES:
+--------------------------------------------------------------------------------
+RANDOM : generates a random integer between 0 and 32767.
+UID : user ID of the user currently logged in.
+

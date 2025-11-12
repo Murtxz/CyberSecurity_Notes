@@ -1,0 +1,15 @@
+SYNTAX:
+read var_name
+case $var_name in
+	var_value1) <code>;;     //double semicolon required
+	var_value2) <code>;; 	 // ")" after the variable value (EX: a), b), 1)..etc)
+	*) echo "Invalid input"   //"*" is default case
+esac
+----------------------------------------------------------------------------------
+to put multuple lines of code in a single variable_value:
+ 	var_value3)
+		echo "random"
+		cmd
+		echo "random"
+		cmd;;          //just put ;; after you're done 
+-----------------------------------------------------------------------------------

@@ -1,0 +1,51 @@
+AMP
+Cisco Advanced Malware Protection (AMP) is an enterprise-class advanced malware analysis and protection solution. It provides comprehensive 
+malware protection for organizations before, during, and after an attack:
+
+Before an attack, AMP strengthens defenses and protects against known and emerging threats.
+During an attack, AMP identifies and blocks policy-violating file types, exploit attempts, and malicious files from infiltrating the network.
+
+After an attack, or after a file is initially inspected, AMP goes beyond point-in-time detection capabilities and continuously monitors and 
+analyzes all file activity and traffic, regardless of disposition, searching for any indications of malicious behavior. If a file with an 
+unknown or previously deemed “good” disposition starts behaving badly, AMP will detect it and instantly alert security teams with an indication 
+of compromise. It then provides visibility into where the malware originated, what systems were affected, and what the malware is doing.
+
+AMP accesses the collective security intelligence of the Cisco Talos Security Intelligence and Research Group. Talos detects and correlates 
+threats in real time using the largest threat-detection network in the world.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+WSA AND CWS
+
+WSA
+A Cisco Web Security Appliance (WSA) is a secure web gateway that combines leading protections to help organizations address the growing 
+challenges of securing and controlling web traffic. WSA protects the network by automatically blocking risky sites and testing unknown sites 
+before allowing users to access them. WSA provides malware protection, application visibility and control, acceptable use policy controls, 
+insightful reporting and secure mobility.
+
+While WSA protects the network from malware intrusion, it does not provide protection for users who want to connect to the internet directly 
+outside of the protected network, such as at a public Wi-Fi service. In this instance, the user’s PC can be infected with malware which can then 
+spread to other networks and devices. To help protect user PCs from these types of malware infections there is Cisco Cloud Web Security (CWS).
+
+CWS together with WSA provides comprehensive protection against malware and the associated impacts. The Cisco CWS solution enforces secure 
+communication to and from the internet and provides remote workers the same level of security as onsite employees when using a laptop issued by 
+the employer. Cisco CWS incorporates two main functions, web filtering and web security, and both are accompanied by extensive, centralized 
+reporting.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+ESA
+A Cisco Email Security Appliance (ESA)/ Cisco Cloud Email Security helps to mitigate email-based threats. The Cisco ESA defends 
+mission-critical email systems.
+
+The Cisco ESA is constantly updated by real-time feeds from the Cisco Talos, which detects and correlates threats using a worldwide database 
+monitoring system.
+
+These are some of the main features of ESA:
+
+Global threat intelligence - Cisco Talos provides a 24-hour view into global traffic activity. It analyzes anomalies, uncovers new threats, and 
+monitors traffic trends.
+Spam blocking - A multilayered defense combines an outer layer of filtering based on the reputation of the sender and an inner layer of 
+filtering that performs a deep analysis of the message.
+Advanced malware protection – Includes AMP that takes advantage of the vast cloud security intelligence network of Sourcefire. It delivers 
+protection across the attack continuum before, during, and after an attack.
+Outbound message control - Controls outbound messages to help ensure that important messages comply with industry standards and are protected in 
+transit.

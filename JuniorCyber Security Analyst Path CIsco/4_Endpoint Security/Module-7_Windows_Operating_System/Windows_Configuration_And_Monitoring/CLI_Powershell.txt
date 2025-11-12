@@ -1,0 +1,38 @@
+The Windows command line interface (CLI) can be used to run programs, navigate the file system, and manage files and folders. In addition, files 
+called batch files can be created to execute multiple commands in succession, much like a basic script.
+
+The prompt displays the current location within the file system. These are a few things to remember when using the CLI:
+
+The file names and paths are not case-sensitive, by default.
+
+Storage devices are assigned a letter for reference. The drive letter is followed by a colon and backslash (∖). This indicates the root, or 
+highest level, of the device. Folder and file hierarchy on the device is indicated by separating them with the backslash. For example, the path 
+C:∖Users∖Jim∖Desktop∖file.txt refers to a file called file.txt that is in the Desktop folder within the Jim folder within the Users folder at 
+the root of drive C:.
+
+Commands that have optional switches use the forward slash (/) to delineate between the command and the switch option.
+You can use the Tab key to auto-complete commands when directories or files are referenced.
+
+Windows keeps a history of the commands that were entered during a CLI session. Access previously entered commands by using the up and down 
+arrow keys.
+
+To switch between storage devices, type the letter of the device, followed by a colon, and then press Enter
+
+
+
+POWERSHELL::
+
+Another environment, called the Windows PowerShell, can be used to create scripts to automate tasks that the regular CLI is unable to create.
+
+These are the types of commands that PowerShell can execute:
+
+cmdlets - These commands perform an action and return an output or object to the next command that will be executed.
+PowerShell scripts - These are files with a .ps1 extension that contain PowerShell commands that are executed.
+PowerShell functions - These are pieces of code that can be referenced in a script.
+
+There are four levels of help in Windows PowerShell:
+
+get-help PS command - Displays basic help for a command
+get-help PS command [-examples] - Displays basic help for a command with examples
+get-help PS command [-detailed] - Displays detailed help for a command with examples
+get-help PS command [-full] - Displays all help information for a command with examples in greater depth

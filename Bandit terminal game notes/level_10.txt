@@ -1,0 +1,12 @@
+so this was a pretty straightforward level
+we are given data.txt file with the password but it is base64 encoded
+so we use base64 command :
+base64 [OPTIONS] FILENAME
+
+in our case:
+
+base64 -d data.txt | cat
+
+-d means decode
+
+Password for level 11 is dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr

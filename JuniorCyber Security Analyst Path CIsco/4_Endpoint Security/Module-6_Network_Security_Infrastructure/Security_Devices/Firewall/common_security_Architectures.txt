@@ -1,0 +1,42 @@
+THREE COMMON FIREWALL DESIGNS:
+
+Private and Public
+the public network (or outside network) is untrusted, and the private network (or inside network) is trusted.
+
+Typically, a firewall with two interfaces is configured as follows:
+
+Traffic originating from the private network is permitted and inspected as it travels toward the public network. Inspected traffic returning 
+from the public network and associated with traffic that originated from the private network is permitted.
+Traffic originating from the public network and traveling to the private network is generally blocked.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Demilitarized Zone
+A demilitarized zone (DMZ) is a firewall design where there is typically one inside interface connected to the private network, one outside 
+interface connected to the public network, and one DMZ interface, as shown in the figure.
+
+Traffic originating from the private network is inspected as it travels toward the public or DMZ network. This traffic is permitted with little 
+or no restriction. Inspected traffic returning from the DMZ or public network to the private network is permitted.
+
+Traffic originating from the DMZ network and traveling to the private network is usually blocked.
+
+Traffic originating from the DMZ network and traveling to the public network is selectively permitted based on service requirements.
+
+Traffic originating from the public network and traveling toward the DMZ is selectively permitted and inspected. This type of traffic is 
+typically email, DNS, HTTP, or HTTPS traffic. Return traffic from the DMZ to the public network is dynamically permitted.
+
+Traffic originating from the public network and traveling to the private network is blocked.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Zone-Based Policy Firewalls
+Zone-based policy firewalls (ZPFs) use the concept of zones to provide additional flexibility. A zone is a group of one or more interfaces that 
+have similar functions or features. Zones help you specify where a Cisco IOS firewall rule or policy should be applied. In the figure, security 
+policies for LAN 1 and LAN 2 are similar and can be grouped into a zone for firewall configurations. By default, the traffic between interfaces 
+in the same zone is not subject to any policy and passes freely. However, all zone-to-zone traffic is blocked. In order to permit traffic between 
+zones, a policy allowing or inspecting traffic must be configured.
+
+The only exception to this default deny any policy is the router self zone. The self zone is the router itself and includes all the router 
+interface IP addresses. Policy configurations that include the self zone would apply to traffic destined to and sourced from the router. By 
+default, there is no policy for this type of traffic. Traffic that should be considered when designing a policy for the self zone includes 
+management plane and control plane traffic, such as SSH, SNMP, and routing protocols.

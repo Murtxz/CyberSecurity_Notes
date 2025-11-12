@@ -1,0 +1,39 @@
+ACL's
+
+An Access Control List (ACL) is a series of commands that control whether a device forwards or drops packets based on information found in the 
+packet header. When configured, ACLs perform the following tasks:
+
+They limit network traffic to increase network performance. For example, if corporate policy does not allow video traffic on the network, ACLs 
+that block video traffic could be configured and applied. This would greatly reduce the network load and increase network performance.
+
+They provide traffic flow control. ACLs can restrict the delivery of routing updates to ensure that the updates are from a known source.
+They provide a basic level of security for network access. ACLs can allow one host to access a part of the network and prevent another host 
+from accessing the same area. For example, access to the Human Resources network can be restricted to authorized users.
+
+They filter traffic based on traffic type. For example, an ACL can permit email traffic, but block all Telnet traffic.
+
+They screen hosts to permit or deny access to network services. ACLs can permit or deny a user to access file types, such as FTP or HTTP.
+
+In addition to either permitting or denying traffic, ACLs can be used for selecting types of traffic to be analyzed, forwarded, or processed in 
+other ways. For example, ACLs can be used to classify traffic to enable priority processing. This capability is similar to having a VIP pass at 
+a concert or sporting event. The VIP pass gives selected guests privileges not offered to general admission ticket holders, such as priority 
+entry or being able to enter a restricted area.
+
+
+Two types of Cisco IPv4 ACLs are standard and extended. Standard ACLs can be used to permit or deny traffic only from source IPv4 addresses. 
+The destination of the packet and the ports involved are not evaluated.
+
+Extended ACLs filter IPv4 packets based on several attributes that include:
+
+Protocol type
+Source IPv4 address
+Destination IPv4 address
+Source TCP or UDP ports
+Destination TCP or UDP ports
+Optional protocol type information for finer control
+Standard and extended ACLs can be created using either a number or a name to identify the ACL and its list of statements.
+
+Using numbered ACLs is an effective method for determining the ACL type on smaller networks with more homogeneously defined traffic. However, 
+a number does not provide information about the purpose of the ACL. For this reason, a name can be used to identify a Cisco ACL.
+
+By configuring ACL logging, an ACL message can be generated and logged when traffic meets the permit or deny criteria defined in the ACL.

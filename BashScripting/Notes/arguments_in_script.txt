@@ -1,0 +1,26 @@
+script_name.sh arg1 arg2   (while running the script)
+-----------------------------------------------------------
+INSIDE THE SCRIPT:
+
+To get no. of arguments :	$#
+To display all arguments:	$@
+To use or display an argument : $1 $2....$n (depends on how many used)
+
+you can pair it with for loop:
+#to display one by one 
+for arg in $@
+do
+	echo "argument is $arg"
+done
+
+#when we are passing multiple arguments we can shift the arguments 
+
+# A B C
+shift
+# B C      {same like array_shift function}
+
+EX:
+echo $1
+shift
+echo $@
+

@@ -1,0 +1,27 @@
+Windows has many commands that can be entered at the command line. One important command is the net command, which is used in the administration 
+and maintenance of the OS. The net command supports many subcommands that follow the net command and can be combined with switches to focus on 
+specific output.
+
+here are some net commands :
+
+net accounts
+Sets password and logon requirements for users
+
+net session
+Lists or disconnects sessions between a computer and other computers on the network
+
+net share
+Creates, removes, or manages shared resources
+
+net start
+Starts a network service or lists running network services
+
+net stop
+Stops a network service
+
+net use
+Connects, disconnects, and displays information about shared network resources
+
+net view
+Shows a list of computers and network devices on the network
+

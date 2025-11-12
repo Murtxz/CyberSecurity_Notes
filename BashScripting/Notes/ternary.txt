@@ -1,0 +1,1 @@
+[[ condition ]] && <code when true> || <code when false>

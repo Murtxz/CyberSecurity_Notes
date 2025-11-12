@@ -1,0 +1,4 @@
+An Introduction to Client-Server Communications
+Servers are computers with software installed that enables them to provide services to clients across the network. There are many types of 
+services. Some provide external resources such as files, email messages, or web pages to clients upon request. Other services run maintenance 
+tasks such as log management, memory management, disk scanning, and more. Each service requires separate server software

@@ -1,0 +1,11 @@
+TTPs stands for Tactics, Techniques & Procedures. This includes the whole MITRE ATT&CK Matrix, which means all the steps taken by an adversary 
+to achieve his goal, starting from phishing attempts to persistence and data exfiltration. 
+
+If you can detect and respond to the TTPs quickly, you leave the adversaries almost no chance to fight back. For, example if you could detect 
+a Pass-the-Hash attack using Windows Event Log Monitoring and remediate it, you would be able to find the compromised host very quickly and 
+stop the lateral movement inside your network. At this point, the attacker would have two options:
+
+Go back, do more research and training, reconfigure their custom tools
+Give up and find another target
+
+Remote Access tool used by chinese Hacker Group : Cobalt Strike

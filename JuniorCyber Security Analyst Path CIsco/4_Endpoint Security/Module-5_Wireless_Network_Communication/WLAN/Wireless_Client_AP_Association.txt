@@ -1,0 +1,32 @@
+For wireless devices to communicate over a network, they must first associate with an AP or wireless router. An important part of the 802.11 
+process is discovering a WLAN and subsequently connecting to it. Wireless devices complete the following three stage process :
+
+Discover a wireless AP
+Authenticate with AP
+Associate with AP
+
+
+In order to have a successful association, a wireless client and an AP must agree on specific parameters. Parameters must then be configured on 
+the AP and subsequently on the client to enable the negotiation of a successful association.
+
+SSID - The SSID name appears in the list of available wireless networks on a client. In larger organizations that use multiple VLANs to segment 
+traffic, each SSID is mapped to one VLAN. Depending on the network configuration, several APs on a network can share a common SSID.
+
+Password - This is required from the wireless client to authenticate to the AP.
+
+Network mode - This refers to the 802.11a/b/g/n/ac/ad WLAN standards. APs and wireless routers can operate in a Mixed mode meaning that they can 
+simultaneously support clients connecting via multiple standards.
+
+Security mode - This refers to the security parameter settings, such as WEP, WPA, or WPA2. Always enable the highest security level supported.
+
+Channel settings - This refers to the frequency bands used to transmit wireless data. Wireless routers and APs can scan the radio frequency 
+channels and automatically select an appropriate channel setting. The channel can also be set manually if there is interference with another AP 
+or wireless device.
+
+
+WLC (wireless lan controller)
+All of the control and management functions of the APs on a network can be centralized into a Wireless LAN Controller (WLC). When using a WLC, 
+the APs no longer act autonomously, but instead act as lightweight APs (LWAPs). LWAPs only forward data between the wireless LAN and the WLC. 
+All management functions, such as defining SSIDs and authentication are conducted on the centralized WLC rather than on each individual AP. 
+A major benefit of centralizing the AP management functions in the WLC is simplified configuration and monitoring of numerous access points, 
+among many other benefits.

@@ -1,0 +1,26 @@
+(ISC)² Certified in Cybersecurity		Entry-level certification	Global cert (plus fee)	Limited-time free exam; $50 maintenance
+Google/Coursera	Professional Certificate	Shareable certificate	Audit for free; top-tier beginner content
+Cisco Networking Academy			Intro course + badge	Digital badge	Basics of cybersecurity and networking
+IBM SkillsBuild					Learning path + badges	Credly badges	Hands-on labs, industry-recognized
+Fortinet NSE (1–3)				Entry-level training + badges	Digital badges	Multiple tracks; free learning
+EC-Council CodeRed D	FE			Forensics course	Certificate of Achievement
+Sanfoundry Certification			MCQ-based self-test	Certificate of Merit	Lifetime validity if top grades
+Great Learning – Intro to Cybersecurity
+						Short MOOC	Certificate of Completion	Quick overview, beginner-friendly
+Simplilearn / Picus / Splunk			Specialist short courses	Completion certificate	Varies by provider
+Microsoft / Udemy Promos			Promotional courses	Certificate	Limited-time opportunities
+Final Thoughts
+
+If you're just starting out:
+
+Go for Google’s Cybersecurity Certificate for structured, beginner-friendly learning.
+
+Pair it with (ISC)² CC and Cisco’s intro course to reinforce foundational knowledge and credentials.
+
+For hands-on experience:
+
+Try IBM SkillsBuild and EC-Council CodeRed D|FE for practical assignments and labs.
+
+Supplement learning with Fortinet NSE badges and Sanfoundry tests for diverse skill exposure.
+
+Also, keep an eye out for Udemy and LinkedIn promotions to grab even more courses with certificates for free.

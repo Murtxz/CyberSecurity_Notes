@@ -1,0 +1,26 @@
+so in this challenge we are given a website lab with different tools and services:
+the challenges are given to us through the inbox 
+
+SAMPLE 1:
+to detect this malware we just need to add the hash of the file in the blacklist of the antivirus software
+
+SAMPLE 2:
+this is immune to the first remedy because the hash can be changed even by slightly editing the file 
+so we block the ip address to where the malware was reporting back to (command and control server).
+
+SAMPLE 3:
+so for this the above techniques wont work cus the attacker can get multiple ip addresses for their use.
+so we blacklist the domain name which the malware was using which stopped the threat.
+
+SAMPLE 4:
+so to detect this sample all we had to was to add a registry rule...
+the malware attempted to change some registry values which disabled realtime protection 
+so we added a rule to block whatever tries to attempt a similar kind of behaviour.
+
+SAMPLE 5:
+so to block this sample we had to create an outgoing network rule which restricts any program to send requests to ANY ip on ANY port
+with size 97 bytes and the frequency of 1800s 
+
+SAMPLE 6:
+so for the final sample we had to create a restriction for a process named cmd.exe which contained a string %temp%/exfiltr8 
+that successfully blocked the malware from running.

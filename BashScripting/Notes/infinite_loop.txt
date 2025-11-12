@@ -1,0 +1,14 @@
+#SYTNAX:
+
+while true
+do
+	code
+done
+
+#to keep performing certain operations/commands
+#INFINITE FOR LOOP
+
+for (( ;; ))
+do
+	code
+done

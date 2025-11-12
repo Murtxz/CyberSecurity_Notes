@@ -1,0 +1,8 @@
+NTFS stores files as a series of attributes, such as the name of the file, or a timestamp. The data which the file contains is stored in the 
+attribute $DATA, and is known as a data stream. By using NTFS, you can connect Alternate Data Streams (ADSs) to the file. This is sometimes used 
+by applications that are storing additional information about the file. The ADS is an important factor when discussing malware. This is because 
+it is easy to hide data in an ADS. An attacker could store malicious code within an ADS that can then be called from a different file.
+
+In the NTFS file system, a file with an ADS is identified after the filename and a colon, for example, Testfile.txt:ADS. This filename indicates 
+an ADS called ADS is associated with the file called Testfile.txt. 
+

@@ -1,0 +1,5 @@
+if [ -d folder_name ]   //if folder exists
+if [ ! -d folder_name ] //if folder not exists
+
+if [ -f file_name ]   //if file exists
+if [! -f file_name ]  //if file not exists

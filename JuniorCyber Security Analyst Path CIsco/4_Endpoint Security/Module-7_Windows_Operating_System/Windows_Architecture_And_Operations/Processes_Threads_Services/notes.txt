@@ -1,0 +1,13 @@
+A Windows application is made up of processes. The application can have one or many processes dedicated to it. A process is any program that is 
+currently executing. Each process that runs is made up of at least one thread. A thread is a part of the process that can be executed. The 
+processor performs calculations on the thread.
+
+All of the threads dedicated to a process are contained within the same address space. This means that these threads may not access the address 
+space of any other process. This prevents corruption of other processes. Because Windows multitasks, multiple threads can be executed at the same 
+time. The amount of threads that can be executed at the same time is dependent on the number of the computer’s processors.
+
+Some of the processes that Windows runs are services. These are programs that run in the background to support the operating system and 
+applications. They can be set to start automatically when Windows boots or they can be started manually. They can also be stopped, restarted, or 
+disabled.
+
+Services provide long-running functionality, such as wireless or access to an FTP server. To configure Windows Services, search for services.

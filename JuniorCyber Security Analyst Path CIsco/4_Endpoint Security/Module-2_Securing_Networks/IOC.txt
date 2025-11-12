@@ -1,0 +1,4 @@
+Many network attacks can be prevented by sharing information about indicators of compromise (IOC). Each attack has unique identifiable 
+attributes. Indicators of compromise are the evidence that an attack has occurred. IOCs can be features that identify malware files, 
+IP addresses of servers that are used in attacks, filenames, and characteristic changes made to end system software, among others. 
+IOCs help cybersecurity personnel identify what has happened in an attack and develop defenses against the attack.

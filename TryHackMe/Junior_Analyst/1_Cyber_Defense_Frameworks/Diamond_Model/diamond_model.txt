@@ -1,0 +1,5 @@
+the Diamond Model is composed of four core features: adversary, infrastructure, capability, and victim, and establishes the fundamental atomic 
+element of any intrusion activity. You might have also noticed two additional components or axes of the Diamond Model - Social, 
+Political and Technology; we will go into a little bit more detail about them later in this room. Why is it called a "Diamond Model"? The four 
+core features are edge-connected, representing their underlying relationships and arranged in the shape of a diamond. 
+

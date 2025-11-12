@@ -1,0 +1,17 @@
+UDP is a simpler transport layer protocol than TCP. It does not provide reliability and flow control, which means it requires fewer header 
+fields. Because the sender and the receiver UDP processes do not have to manage reliability and flow control, this means UDP datagrams can be 
+processed faster than TCP segments. UDP provides the basic functions for delivering datagrams between the appropriate applications, with very 
+little overhead and data checking.
+
+Note: UDP divides data into datagrams that are also referred to as segments
+
+
+UDP is a connectionless protocol. Because UDP does not provide reliability or flow control, it does not require an established connection. 
+Because UDP does not track information sent or received between the client and server, UDP is also known as a stateless protocol.
+
+UDP features include the following:
+
+Data is reconstructed in the order that it is received.
+Any segments that are lost are not resent.
+There is no session establishment.
+The sending is not informed about resource availability.

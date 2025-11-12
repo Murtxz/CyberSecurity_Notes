@@ -1,0 +1,15 @@
+so for this level we had to read a file which is named "-".
+
+and we cant simply open this file using cat - cus "-" is used to apply options in
+the command so we have to specify the full directory for it to open and read as 
+following:
+
+cat ./-
+
+can also use
+cat < - 
+more -
+
+this will open the file named "-".
+
+Password for the next level 2 = 263JGJPfgU6LtdEvgfWU1XP5yac29mFx

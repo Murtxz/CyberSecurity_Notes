@@ -1,0 +1,13 @@
+APT's:
+
+An advanced persistent threat (APT) is a continuous attack that uses elaborate espionage tactics involving multiple actors and/or 
+sophisticated malware to gain access to and analyze a target’s network.
+Attackers operate under the radar and remain undetected for a long period of time, with potentially devastating consequences. APTs typically 
+target governments and high-level organizations and are usually well-orchestrated and well-funded.
+
+
+Algorithm Attacks:
+
+algorithm attacks take advantage of algorithms in a piece of legitimate software to generate unintended behaviors. For example, algorithms 
+used to track and report how much energy a computer consumes can be used to select targets or trigger false alerts. They can also disable a 
+computer by forcing it to use up all its RAM or by overworking its central processing unit (CPU).

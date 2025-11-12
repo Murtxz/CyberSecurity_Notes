@@ -1,0 +1,9 @@
+# taking input from user:
+echo "enter your name : "   //always provide instructions before taking an input
+read VAR_NAME
+echo $VAR_NAME
+
+# to prompt the user and store the value of variable, in the same line:
+read -p "Instruction" VAR_NAME
+echo $VAR_NAME  //in this method the input is taken on the same line rather than a new line
+

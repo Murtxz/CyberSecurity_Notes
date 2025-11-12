@@ -1,0 +1,21 @@
+so in this level the password file was somewhere on the server and we were given some
+of its attributes to find it:
+33 bytes in size
+user bandit7
+group bandit6
+
+so we used manual of find to implement these options 
+
+find / -type f -size 33c -user bandit7 -group bandit6 
+
+but this gave many permission denied errors and cluttered the terminal
+to find our required file we need to send the errors to a different location
+so we append:
+2>/dev/null
+
+2> is errors and > means redirecting to the specified path.
+so the final command to find the password was 
+
+find / -type f -size 33c -user bandit7 -group bandit6 2>/dev/null
+
+the password for level 7 is : morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj

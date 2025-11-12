@@ -1,0 +1,23 @@
+The bits within the network portion of the address must be identical for all devices that reside in the same network. The bits within the host 
+portion of the address must be unique to identify a specific host within a network. If two hosts have the same bit-pattern in the 
+specified network portion of the 32-bit stream, those two hosts will reside in the same network
+
+assigning an IPv4 address to a host requires the following:
+
+IPv4 address - This is the unique IPv4 address of the host.
+Subnet mask- This is used to identify the network/host portion of the IPv4 address.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+PREFIX LENGTH:
+the number of bits set to 1 from left to right in a subnet mask is the prefix length.refer the image in this folder.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+ANDING PROCESS:
+IPv4 host address (192.168.10.10) - The IPv4 address of the host in dotted decimal and binary formats.
+
+Subnet mask (255.255.255.0) - The subnet mask of the host in dotted decimal and binary formats.
+
+Network address (192.168.10.0) - The logical AND operation between the IPv4 address and subnet mask results in an IPv4 network address shown 
+in dotted decimal and binary formats.
+---------------------------------------------------------------------------------------------------------------------------------------------
+

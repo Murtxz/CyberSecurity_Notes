@@ -1,0 +1,19 @@
+There are two important registry items that are used to automatically start applications and services:
+
+HKEY_LOCAL_MACHINE - Several aspects of Windows configuration are stored in this key, including information about services that start with each 
+boot.
+
+HKEY_CURRENT_USER - Several aspects related to the logged in user are stored in this key, including information about services that start only 
+when the user logs on to the computer.
+
+Different entries in these registry locations define which services and applications will start, as indicated by their entry type. These types 
+include Run, RunOnce, RunServices, RunServicesOnce, and Userinit. These entries can be manually entered into the registry, but it is much safer 
+to use the Msconfig.exe tool. This tool is used to view and change all of the start-up options for the computer.
+------------------------------
+
+WINDOWS SHUTDOWN::
+
+During shutdown, the computer will close user mode applications first, followed by kernel mode processes. If a user mode process does not 
+respond within a certain amount of time, the OS will display notification and allow the user to wait for the application to respond, or forcibly 
+end the process. If a kernel mode process does not respond, the shutdown will appear to hang, and it may be necessary to shut down the computer 
+with the power button.

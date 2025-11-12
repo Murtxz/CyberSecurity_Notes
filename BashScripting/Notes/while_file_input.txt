@@ -1,0 +1,23 @@
+#to use while loop to take input from a file and display its content:
+while read var_name
+do
+	echo $var_name
+done < file_name
+#NOTE: the file name should have each word or element in a new line
+
+#to read from a csv file
+
+while IFS="," read f1 f2 f3    //IFS used to seperate "," in the csv file
+do			      //to only access one field just use that variable
+	echo $f1	     //example just use f1 or f2 or f3
+	echo $f2
+	echo $f3
+done < file_name.csv
+-----------------------------------------------------------------------------------
+#enhanced version of csv file loop (excludes the first row cause it is kinda useless)
+cat file_name.csv | awk 'NR!=1 {print}' | while IFS="," read f1 f2 f3
+do
+	code
+done
+# "NR!=1" tells the awk to not include the first row
+------------------------------------------------------------------------------------

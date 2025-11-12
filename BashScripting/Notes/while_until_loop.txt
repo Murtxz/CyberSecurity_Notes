@@ -1,0 +1,15 @@
+SYNTAX:
+while [[ condition ]]
+do
+	code
+	variable increment (  EX: let count++ or ((count++))   )
+done
+
+
+#until loop 
+#will keep executing until a certain condition becomes true
+until [[ terminating condition ]]
+do
+	code
+	decrement
+done

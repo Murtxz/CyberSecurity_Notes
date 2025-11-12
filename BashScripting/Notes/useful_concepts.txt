@@ -1,0 +1,21 @@
+break : used to break out of a loop
+continue : to skip the current iteration of a loop
+
+sleep : to create a delay between two commands/executions EX: sleep 1s/1m..
+
+exit : to stop a script at a certain point
+
+$? (exit status): gives the status of the previous command whether it was successful.
+   => 0 for successful and any other number indicates the command was unsuccessful
+	#if you want to check for a command previous to the previous command
+	then use $$? or $$$? and so on.
+
+basename - strip directory info and only give the filename
+
+dirname- strip the filename and only give the directory path
+
+realpath - gives you full path for a file
+
+#to run a script in background :
+nohup ./script_name &
+

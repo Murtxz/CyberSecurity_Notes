@@ -1,0 +1,44 @@
+exFAT
+This is a simple file system supported by many different operating systems.
+FAT has limitations to the number of partitions, partition sizes, and file sizes that it can address, so it is not usually used for hard drives 
+(HDs) or solid-state drives (SSDs) anymore.
+
+Both FAT16 and FAT32 are available to use, with FAT32 being the most common because it has many fewer restrictions than FAT16.
+
+
+Hierarchical File System Plus (HFS+)
+This file system is used on MAC OS X computers and allows much longer filenames, file sizes, and partition sizes than previous file systems.
+Although it is not supported by Windows without special software, Windows is able to read data from HFS+ partitions.
+
+
+Extended File System (EXT)
+This file system is used with Linux-based computers.
+Although it is not supported by Windows, Windows is able to read data from EXT partitions with special software.
+
+
+New Technology File System (NTFS)
+This is the most commonly used file system when installing Windows. All versions of Windows and Linux support NTFS.
+Mac-OS X computers can only read an NTFS partition. They are able to write to an NTFS partition after installing special drivers.
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+NTFS is the most widely used file system for Windows for many reasons. NTFS supports very large files and partitions and it is very compatible 
+with other operating systems. NTFS is also very reliable and supports recovery features. Most importantly, it supports many security features. 
+Data access control is achieved through security descriptors. These security descriptors contain file ownership and permissions all the way down 
+to the file level. NTFS also tracks many time stamps to track file activity. Sometimes referred to as MACE, the timestamps Modify, Access, Create,
+and Entry Modified are often used in forensic investigations to determine the history of a file or folder. NTFS also supports file system 
+encryption to secure the entire storage media.
+
+Before a storage device such as a disk can be used, it must be formatted with a file system. In turn, before a file system can be put into place 
+on a storage device, the device needs to be partitioned. A hard drive is divided into areas called partitions. Each partition is a logical storage 
+unit that can be formatted to store information, such as data files or applications. During the installation process, most operating systems 
+automatically partition and format the available drive space with a file system such as NTFS.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+NTFS formatting creates important structures on the disk for file storage, and tables for recording the locations of files:
+
+Partition Boot Sector - This is the first 16 sectors of the drive. It contains the location of the Master File Table (MFT). The last 16 sectors 
+contain a copy of the boot sector.
+Master File Table (MFT) - This table contains the locations of all the files and directories on the partition, including file attributes such as security information and timestamps.
+System Files - These are hidden files that store information about other volumes and file attributes.
+File Area - The main area of the partition where files and directories are stored.
+

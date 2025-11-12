@@ -1,0 +1,10 @@
+so in this level we have a file called data.txt 
+in that there is unreadable text maybe its encoded 
+so we use strings command: strings FILENAME
+strings data.txt
+then we get slightly readable data one word per line 
+then we pipe it to grep to search for "=" cus the password was preceded by it
+
+so final command : strings data.txt | grep =
+
+Password for level 10 = FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey

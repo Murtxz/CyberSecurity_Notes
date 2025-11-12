@@ -1,0 +1,11 @@
+In data networks, devices are labeled with numeric IP addresses to send and receive data over networks. Domain names were created to convert 
+the numeric address into a simple, recognizable name.
+
+The different top-level domains represent either the type of organization or the country of origin. Examples of top-level domains are the 
+following:
+
+.com - a business or industry
+.org - a non-profit organization
+.au - Australia
+.co - Colombia
+

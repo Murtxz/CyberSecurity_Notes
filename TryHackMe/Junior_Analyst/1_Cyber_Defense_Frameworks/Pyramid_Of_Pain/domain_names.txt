@@ -1,0 +1,24 @@
+Domain Names can be thought as simply mapping an IP address to a string of text. A domain name can contain a domain and a top-level domain (e.g. evilcorp.com ) or a sub-domain followed by a domain and top-level domain (e.g. tryhackme.evilcorp.com ).
+
+Punycode is a way of converting words that cannot be written in ASCII, into a Unicode ASCII encoding.
+adıdas.de  which has the Punycode of  **http://xn--addas-o4a.de/** DONOT OPEN
+
+A URL Shortener is a tool that creates a short and unique URL that will redirect to the specific website specified during the initial step of setting up the URL Shortener link. The attackers normally use the following URL-shortening services to generate malicious links: 
+ 
+bit.ly
+goo.gl
+ow.ly
+s.id
+smarturl.it
+tiny.pl
+tinyurl.com
+x.co
+You can see the actual website the shortened link is redirecting you to by appending "+" to it (see the examples below). Type the shortened URL in the address bar of the web browser and add the above characters to see the redirect URL.\
+
+
+Any.run is a sandboxing service that executes the sample, we can review any connections such as HTTP requests, DNS requests or processes communicating with an IP address. To do so, we can look at the "networking" tab located just below the snapshot of the machine.
+
+
+
+
+

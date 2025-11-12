@@ -1,0 +1,22 @@
+1. git clone <link>
+=> this clones a github repository on your local machine.
+
+2. git status 
+=> gives the state of the code (whether its up to date or needs to be commited etc).
+TYPES OF STATES :
+	(i) untracked : new files that git doesnt track yet (NEWFILE).
+	(ii) modified : changed
+	(iii) staged  : file is ready to be committed.
+       (iv) unmodified: unchanged.
+
+3. git add <FILE_NAME> : adds new files or changed files in the working directory of your git.
+   git add . : adds every file to the stage
+
+4. git commit -m "meaningful message" : commits the changes made to the files.
+
+5. git push origin main: to push changes to the remote repo (github) from the local repo (your machine).
+
+6. git init : Used to create a new git repository.
+
+7. 
+

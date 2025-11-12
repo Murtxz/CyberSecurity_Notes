@@ -1,0 +1,26 @@
+All computers connected to a network that participate directly in 
+network communication are classified as hosts. Hosts can send and receive messages on the 
+network. In modern networks, computer hosts can act as a client, a server, or 
+both, as shown in the figure. The software installed on the computer 
+determines which role the computer plays
+
+servers are hosts that have software installed which enable them to provide information
+like email or web pages to other hosts on the network.
+
+Client and server software usually run on separate computers, but it is 
+also possible for one computer to run both client and server software at the same time
+this is also called as Peer-To-Peer network (P2P)
+
+The advantages of peer-to-peer networking:
+
+Easy to set up
+Less complex
+Lower cost because network devices and dedicated servers may not be required
+Can be used for simple tasks such as transferring files and sharing printers
+
+The disadvantages of peer-to-peer networking:
+
+No centralized administration
+Not as secure
+Not scalable
+All devices may act as both clients and servers which can slow their performance

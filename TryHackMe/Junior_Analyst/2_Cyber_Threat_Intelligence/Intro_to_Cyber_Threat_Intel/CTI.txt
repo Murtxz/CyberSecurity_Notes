@@ -1,0 +1,61 @@
+In concrete terms, CTI seeks to answer three essential questions:
+
+Who, or what, is on the other end of this alert indicator?
+What was their behaviour in the past?
+How does my organisation respond, and what should I do about it right now?
+
+A Level 1 analyst is responsible for making the artefacts usable and enriching them until they qualify as intelligence, or demonstrating that 
+they never will. That push is enacted through enrichment: rapid, methodical lookups of public, commercial, and internal sources that shed 
+light on origin, behaviour, and relevance.
+
+
+During the ascent of data to intelligence, three more labels become paramount for analysts to know.
+
+Indicator of Compromise (IOC): Evidence of a breach, such as a C2 address in the logs.
+Indicator of Attack (IOA): A malicious action, such as PowerShell launching an unknown service, is underway.
+Tactics, Techniques, and Procedures (TTP): An adversary's detailed methodologies expressed in MITRE ATT&CK IDs and descriptions.
+
+
+Most SOCs do not build or have intelligence in-house. The insights must be integrated and ingested from reliable sources.
+
+Feed: A scheduled stream of indicators, usually delivered in various formats such as CSV, JSON, STIX, or through TAXII. Over-ingesting feeds 
+without curation drowns analysts in false positives and erodes trust in the programme.
+
+Platform: A structured repository that stores indicators, tracks enrichment, maps relationships, and enforces sharing permissions. MISP and 
+OpenCTI are leading open-source examples.
+
+Sound CTI practice introduces feeds gradually, confirms they align with the organisation's threat model, and promotes them into the platform 
+only after measuring actionability. The platform then becomes the single source of truth—an analyst queries it first, ensuring biographies of 
+indicators evolve rather than fork.
+
+
+SOURCES OF CTI 
+Internal telemetry: SIEM logs, EDR detections, phishing-mailbox submissions provide the highest immediate relevance.
+
+Commercial services: Vendor premium feeds, paid sandboxes**,** and closed-source analytics. These provide high fidelity, but may have export and 
+sharing limits based on licensing.
+
+Open-source intelligence (OSINT): AbuseIPDB, URLhaus, public blogs with IOCs, and academic research. Before applying, information from these 
+sources will need to be cross-confirmed.
+
+Communities & ISACs: Sector-specific lists marked with labels and rich context (e.g., FS-ISAC)
+
+
+CLASSIFICATION OF CTI:
+we can break down threat intel into the following classifications:
+
+Strategic intel: High-level intelligence that looks into the organisation's threat landscape and maps out the risk areas based on trends, 
+patterns and emerging threats that may impact business decisions. An example is an annual ransomware trends report predicting a shift to 
+data-wiping extortion in healthcare.
+
+Tactical intel: Assessments of adversaries' behaviours through analysis of tactics, techniques, and procedures (TTPs). This can be in the form 
+of Advisory notes, such as detailing new T1059.005 (Visual Basic) abuse in malspam.
+
+Operational intel: Campaign-specific details about the motives and intent to perform an attack. This is useful for understanding the critical 
+assets available in the organisation (people, processes, and technologies) that may be targeted.
+
+Technical intel: Atomic indicators and artefacts such as IPs and hashes related to an attack.
+
+Intel Formats
+
+Analysts encounter intelligence in various formats or protocols. Once they have gathered intel, they are responsible for sharing and updating other analysts on new findings about attack techniques. One format in which threat intel can be found is Structured Threat Information Expression (STIX). This JSON schema was developed to describe and specify threat indicators, relationships, and context in a machine-readable form.

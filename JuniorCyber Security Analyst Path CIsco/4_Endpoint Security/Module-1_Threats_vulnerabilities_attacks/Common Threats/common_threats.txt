@@ -1,0 +1,45 @@
+Threat Domain:
+A ‘threat domain’ is considered to be an area of control, authority or protection that attackers can exploit to gain access to a system.
+
+Cyber Threats:
+Software attacks
+A successful denial-of-service (DoS attack).
+A computer virus.
+
+
+Software errors
+A software bug.
+An application going offline.
+A cross-site script or illegal file server share.
+
+
+Sabotage
+An authorized user successfully penetrating and compromising an organization’s primary database.
+The defacement of an organization’s website.
+
+
+Human error
+Inadvertent data entry errors.
+A firewall misconfiguration.
+
+
+Theft
+Laptops or equipment being stolen from an unlocked room.
+
+
+Hardware failures
+Hard drive crashes.
+
+
+Utility interruption
+Electrical power outages.
+Water damage resulting from sprinkler failure.
+
+
+Natural disasters
+Severe storms such as hurricanes or tornados.
+Earthquakes.
+Floods.
+Fires.
+
+

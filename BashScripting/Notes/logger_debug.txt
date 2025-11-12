@@ -1,0 +1,13 @@
+#if you want to maintain loggin for your script, you can use logger in your script
+#you can find logs under /var/logs/messages
+
+EX: #logger "your_message"
+-------------------------------------------------------------------------------------
+
+# to enable debugging while running your script just use set -x at the start of the
+# script
+set -x
+--------------------------------------------------------------------------------------
+
+# to exit script when a command fails 
+set -e

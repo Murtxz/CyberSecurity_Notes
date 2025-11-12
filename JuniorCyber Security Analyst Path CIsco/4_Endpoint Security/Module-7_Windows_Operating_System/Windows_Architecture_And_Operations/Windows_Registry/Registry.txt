@@ -1,0 +1,34 @@
+Windows stores all of the information about hardware, applications, users, and system settings in a large database known as the registry. The 
+ways that these objects interact are also recorded, such as what files an application opens and all of the property details of folders and 
+applications. The registry is a hierarchical database where the highest level is known as a hive, below that there are keys, followed by subkeys. 
+Values store data and are stored in the keys and subkeys. A registry key can be up to 512 levels deep.
+
+THE FIVE HIVES OF WINDOWS REGISTRY:
+
+HKEY_CURRENT_USER (HKCU)
+Holds information concerning the currently logged in user.
+
+HKEY_USERS (HKU)
+Holds information concerning all the user accounts on the host.
+
+HKEY_CLASSES_ROOT (HKCR)
+Holds information about object linking and embedding (OLE) registrations. OLE allows users to embed objects from other applications 
+(like a spreadsheet) into a single document (like a Word document.
+
+HKEY_LOCAL_MACHINE (HKLM)
+Holds system-related information.
+
+HKEY_CURRENT_CONFIG (HKCC)
+Holds information about the current hardware profile.
+
+
+New hives cannot be created. The registry keys and values in the hives can be created, modified, or deleted by an account with administrative 
+privileges. As shown in the figure, the tool regedit.exe is used to modify the registry. 
+
+Registry keys can contain either a subkey or a value. The different values that keys can contain are as follows:
+
+REG_BINARY - Numbers or Boolean values
+REG_DWORD - Numbers greater than 32 bits or raw data
+REG_SZ - String values
+
+

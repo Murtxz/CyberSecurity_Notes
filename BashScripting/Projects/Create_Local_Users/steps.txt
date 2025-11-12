@@ -1,0 +1,11 @@
+1.Check if the script is being executed with sudo privileges
+2.if the user doesnt provide atleast one argument display the help menu
+3.the first parameter is the username
+4.the rest of the parameter are the comments
+5.generate a strong password
+6.generate the user with the password
+7.check if the useradd command succeeded.
+8.set the password
+9.check to see if the password command succeeded
+10.force password change on first login
+11.display the username,password,and the host where the user is created.

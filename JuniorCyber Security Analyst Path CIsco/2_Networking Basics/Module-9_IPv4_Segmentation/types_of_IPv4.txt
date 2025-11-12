@@ -1,0 +1,25 @@
+SPECIAL ADDRESSES:
+There are certain addresses, such as the network address and broadcast address, 
+that cannot be assigned to hosts. There are also special addresses that can 
+be assigned to hosts, but with restrictions on how those hosts can interact 
+within the network.
+----------------------------------------------------------------------------------
+Loopback addresses
+
+Loopback addresses (127.0.0.0 /8 or 127.0.0.1 to 127.255.255.254) are more 
+commonly identified as only 127.0.0.1. These are special addresses used by a host 
+to direct traffic to itself. For example, the ping command is commonly used 
+to test connections to other hosts. But you can also use the ping command to 
+test if the IP configuration on your own device, as shown in the figure.
+-----------------------------------------------------------------------------------
+Link-Local addresses
+
+Link-local addresses (169.254.0.0 /16 or 169.254.0.1 to 169.254.255.254) are 
+more commonly known as the Automatic Private IP Addressing (APIPA) addresses or 
+self-assigned addresses. They are used by a Windows client to self-configure 
+in the event that the client cannot obtain an IP addressing through other 
+methods. Link-local addresses can be used in a peer-to-peer connection but 
+are not commonly used for this purpose.
+------------------------------------------------------------------------------------
+
+

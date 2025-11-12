@@ -1,0 +1,5 @@
+this level was very easy we just had to read a hidden file 
+we just have to enter ls -la command which displays the hidden file and then cat it
+
+password for level 4 : 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+

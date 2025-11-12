@@ -1,0 +1,30 @@
+IP makes no effort to validate whether the source IP address contained in a packet actually came from that source. For this reason, threat 
+actors can send packets using a spoofed source IP address. In addition, threat actors can tamper with the other fields in the IP header to 
+carry out their attacks
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+IP Vulnerabilities:
+
+There are different types of attacks that target IP. The following lists some of the more common IP-related attacks.
+
+ICMP attacks
+Threat actors use Internet Control Message Protocol (ICMP) echo packets (pings) to discover subnets and hosts on a protected network, to 
+generate DoS flood attacks, and to alter host routing tables.
+
+Denial-of-Service (DoS) attacks
+Threat actors attempt to prevent legitimate users from accessing information or services.
+
+Distributed Denial-of-Service (DDoS) attacks
+Similar to a DoS attack, but features a simultaneous, coordinated attack from multiple source machines.
+
+Address spoofing attacks
+Threat actors spoof the source IP address in an attempt to perform blind spoofing or non-blind spoofing.
+
+Man-in-the-middle attack (MiTM)
+Threat actors position themselves between a source and destination to transparently monitor, capture, and control the communication. They could 
+simply eavesdrop by inspecting captured packets or alter packets and forward them to their original destination.
+
+Session hijacking
+Threat actors gain access to the physical network, and then use an MiTM attack to hijack a session.
+
+

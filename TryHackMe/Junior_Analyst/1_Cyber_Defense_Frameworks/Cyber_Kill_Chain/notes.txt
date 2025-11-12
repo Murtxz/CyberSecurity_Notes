@@ -1,0 +1,10 @@
+We will be exploring the following attack phases in this room:
+
+Reconnaissance
+Weaponization
+Delivery
+Exploitation
+Installation
+Command & Control
+Actions on Objectives
+

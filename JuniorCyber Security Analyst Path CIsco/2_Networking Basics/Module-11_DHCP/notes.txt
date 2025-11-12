@@ -1,0 +1,25 @@
+Many home networks and small businesses use a wireless router and modem. In 
+this case, the wireless router is both a DHCP client and a server. 
+The wireless router acts as a client to receive its IPv4 configuration from the ISP 
+and then acts as a DHCP server for internal hosts on the local network. The 
+router receives the public IPv4 address from the ISP, and in its role as a 
+DHCP server, it distributes private addresses to internal hosts
+
+---------------------------------------------------------------------------------
+
+The correct DHCPv4 message a client will send to accept an IPv4 address that is offered by a DHCP server is broadcast DHCPREQUEST.
+
+Explanation of the DHCP Process
+The process a DHCP client uses to obtain an IP address is known as DORA (Discover, Offer, Request, Acknowledge):
+
+Discover (DHCPDISCOVER): The client sends a broadcast message to find any available DHCP servers.
+
+Offer (DHCPOFFER): The server(s) respond with a unicast message offering an IP address.
+
+Request (DHCPREQUEST): The client, having received one or more offers, sends a broadcast message to formally accept the offer from one server (and implicitly decline all others).
+
+Why broadcast? Even though the client knows the IP address of the server it is accepting the offer from, the request is broadcast so that all other DHCP servers that may have sent an DHCPOFFER will know that their offer was not accepted, and they can return the offered IP address to their available pool.
+
+Crucially, this is the message that accepts the IP address.
+
+Acknowledge (DHCPACK): The chosen server sends a final unicast message to the client, confirming the IP address assignment, subnet mask, gateway, lease time, and other configuration details.

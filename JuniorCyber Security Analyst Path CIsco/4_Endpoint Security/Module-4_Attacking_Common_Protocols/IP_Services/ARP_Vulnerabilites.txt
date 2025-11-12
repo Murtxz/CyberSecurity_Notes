@@ -1,0 +1,14 @@
+Any client can send an unsolicited ARP Reply called a “gratuitous ARP.” This is often done when a device first boots up to inform all other 
+devices on the local network of the new device’s MAC address. When a host sends a gratuitous ARP, other hosts on the subnet store the MAC 
+address and IP address contained in the gratuitous ARP in their ARP tables.
+
+However, this feature of ARP also means that any host can claim to be the owner of any IP/MAC they choose. A threat actor can poison the ARP 
+cache of devices on the local network, creating an MiTM attack to redirect traffic. The goal is to associate the threat actor’s MAC address 
+with the IP address of the default gateway in the ARP caches of hosts on the LAN segment. This positions the threat actor in between the victim 
+and all other systems outside of the local subnet.
+
+The ARP poisoning attack can be passive or active. Passive ARP poisoning is where threat actors steal confidential information. Active ARP 
+poisoning is where threat actors modify data in transit, or inject malicious data.
+
+There are many tools available on the internet to create ARP MiTM attacks including dsniff, Cain & Abel, ettercap, Yersinia, and others.
+

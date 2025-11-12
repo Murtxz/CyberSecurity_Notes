@@ -1,0 +1,31 @@
+to schedule a task (one time only)
+use at command
+
+at [TIME]
+	commands
+CTRL+D
+
+EX:
+at 12:00 PM 31 October 2025
+	touch file.txt
+CTRL+D
+
+
+# use atq to check scheduled job
+# use atrm <id> to remove the schedule
+----------------------------------------------------------------------------------------------------
+# now well see how to automate a script to run repetitively using crontab
+
+crontab -l : check existing cron jobs
+crontab -e : to add a cron job
+
+#FORMAT OF CRONJOB:
+* * * * * YOUR_COMMANDS
+
+first  * = minute	(0-59)
+second * = hour		(0-23)
+third  * = day_month	(1-31)
+fourth * = month	(1-12)
+fifth  * = day_week	(0-6) [sunday = 0]
+
+#use crontab guru website for help

@@ -1,0 +1,73 @@
+TCP is considered a reliable, full-featured transport layer protocol, which ensures that all of the data arrives at the destination. TCP 
+includes fields which ensure the delivery of the application data. These fields require additional processing by the sending and receiving hosts.
+
+Note: TCP divides data into segments.
+
+TCP provides reliability and flow control using these basic operations:
+
+Number and track data segments transmitted to a specific host from a specific application
+Acknowledge received data
+Retransmit any unacknowledged data after a certain amount of time
+Sequence data that might arrive in wrong order
+Send data at an efficient rate that is acceptable by the receiver
+----------------------------------------------------------------------------------------------------------------------------------------------
+In addition to supporting the basic functions of data segmentation and reassembly, TCP also provides the following services:
+
+Establishes a Session - TCP is a connection-oriented protocol that negotiates and establishes a permanent connection (or session) between 
+source and destination devices prior to forwarding any traffic. Through session establishment, the devices negotiate the amount of traffic 
+that can be forwarded at a given time, and the communication data between the two can be closely managed.
+
+Ensures Reliable Delivery - For many reasons, it is possible for a segment to become corrupted or lost completely, as it is transmitted over 
+the network. TCP ensures that each segment that is sent by the source arrives at the destination.
+
+Provides Same-Order Delivery - Because networks may provide multiple routes that can have different transmission rates, data can arrive in the 
+wrong order. By numbering and sequencing the segments, TCP ensures segments are reassembled into the proper order.
+
+Supports Flow Control - Network hosts have limited resources (i.e., memory and processing power). When TCP is aware that these resources are 
+overtaxed, it can request that the sending application reduce the rate of data flow. This is done by TCP regulating the amount of data the 
+source transmits. Flow control can prevent the need for retransmission of the data when the resources of the receiving host are overwhelmed.
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+For the original message to be understood by the recipient, all the data must be received and the data in these segments must be reassembled 
+into the original order. Sequence numbers are assigned in the header of each packet to achieve this goal. The sequence number represents 
+the first data byte of the TCP segment.
+
+During session setup, an initial sequence number (ISN) is set. This ISN represents the starting value of the bytes that are transmitted to the 
+receiving application. As data is transmitted during the session, the sequence number is incremented by the number of bytes that have been 
+transmitted. This data byte tracking enables each segment to be uniquely identified and acknowledged. Missing segments can then be identified.
+
+The ISN does not begin at one but is effectively a random number. This is to prevent certain types of malicious attacks. For simplicity, we 
+will use an ISN of 1 for the examples in this module.
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+The sequence (SEQ) number and acknowledgement (ACK) number are used together to confirm receipt of the bytes of data contained in the 
+transmitted segments. The SEQ number identifies the first byte of data in the segment being transmitted. TCP uses the ACK number sent back to 
+the source to indicate the next byte that the receiver expects to receive. This is called expectational acknowledgement.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Host operating systems today typically employ an optional TCP feature called selective acknowledgment (SACK), negotiated during the three-way 
+handshake. If both hosts support SACK, the receiver can explicitly acknowledge which segments (bytes) were received including any discontinuous 
+segments. The sending host would therefore only need to retransmit the missing data. For example, in the next figure, again using segment 
+numbers for simplicity, host A sends segments 1 through 10 to host B. If all the segments arrive except for segments 3 and 4, host B can 
+acknowledge that it has received segments 1 and 2 (ACK 3), and selectively acknowledge segments 5 through 10 (SACK 5-10). Host A would only 
+need to resend segments 3 and 4.
+
+show PCA sending 10 segments to PCB, but segments 3 and 4 fail to arrive. This time PCB sends an ack 3 and a sack 5-10 letting PCA know to 
+resend missing segments 3 and 4 and the continue with segment 11
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+TCP also provides mechanisms for flow control. Flow control is the amount of data that the destination can receive and process reliably. Flow 
+control helps maintain the reliability of TCP transmission by adjusting the rate of data flow between source and destination for a given session. 
+To accomplish this, the TCP header includes a 16-bit field called the window size.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+The initial window size is agreed upon when the TCP session is established during the three-way handshake. The source device must limit the 
+number of bytes sent to the destination device based on the window size of the destination. Only after the source device receives an 
+acknowledgment that the bytes have been received, can it continue sending more data for the session. Typically, the destination will not wait 
+for all the bytes for its window size to be received before replying with an acknowledgment. As the bytes are received and processed, the 
+destination will send acknowledgments to inform the source that it can continue to send additional bytes.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+The MSS is part of the options field in the TCP header that specifies the largest amount of data, in bytes, that a device can receive in a 
+single TCP segment. The MSS size does not include the TCP header. The MSS is typically included during the three-way handshake.
+

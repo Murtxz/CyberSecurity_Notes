@@ -1,0 +1,13 @@
+CTID
+
+MITRE formed an organization named The  Center of Threat-Informed Defense  ( CTID ). This organization consists of various companies and 
+vendors from around the globe. Their objective is to conduct research on cyber threats and their TTPs and share this research to improve 
+cyber defense for all. 
+
+Some of the companies and vendors who are participants of CTID:
+
+AttackIQ (founder)
+Verizon
+Microsoft (founder)
+Red Canary (founder)
+Splunk

@@ -1,0 +1,5 @@
+head -no_of_lines : lists top specified lines of a file---- default : 10 lines
+tail -no_of_lines : lists bottom specifie lines of a file----  default : 10 lines
+-----------------------------------------------------------------------------------
+nl FILE_PATH ; displays file with numbered lines
+

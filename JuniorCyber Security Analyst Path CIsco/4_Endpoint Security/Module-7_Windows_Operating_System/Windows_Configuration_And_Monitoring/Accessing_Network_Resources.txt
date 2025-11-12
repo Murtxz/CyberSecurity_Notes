@@ -1,0 +1,29 @@
+Like other operating systems, Windows uses networking for many different applications such as web, email, and file services. Originally 
+developed by IBM, Microsoft aided in the development of the Server Message Block (SMB) protocol to share network resources. SMB is mostly used 
+for accessing files on remote hosts. The Universal Naming Convention (UNC) format is used to connect to resources, for example:
+
+∖∖servername∖sharename∖file
+
+In the UNC, servername is the server that is hosting the resource. This can be a DNS name, a NetBIOS name, or simply an IP address. The 
+sharename is the root of the folder in the file system on the remote host, while the file is the resource that the local host is trying to find. 
+The file may be deeper within the file system and this hierarchy will need to be indicated.
+
+
+Access control can be applied to the folders and files to restrict users and groups to specific functions such as read, write, or deny. There 
+are also special shares that are automatically created by Windows. These shares are called administrative shares. An administrative share is 
+identified by the dollar sign ($) that comes after the share name. Each disk volume has an administrative share, represented by the volume 
+letter and the $ such as C$, D$, or E$. The Windows installation folder is shared as admin$, the printers’ folder is shared as print$, and there 
+are other administrative shares that can be connected. Only users with administrative privileges can access these shares.
+
+
+RDP::
+
+you can also log in to a remote host and manipulate that computer, as if it were local, to make configuration changes, install software, or 
+troubleshoot an issue. In Windows, this feature uses the Remote Desktop Protocol (RDP). When investigating security incidents, a security 
+analyst uses RDP often to access remote computers. To start RDP and connect to a remote computer, search for remote desktop and click the 
+application.
+
+Because RDP is designed to permit remote users to control individual hosts, it is a natural target for threat actors. Care should be taken when 
+activating RDP, especially on unpatched legacy versions of Windows such as those that are still found in industrial control systems. Care 
+should be taken to limit the exposure of RDP to the internet, and security approaches and access control policies, such as Zero Trust, should be 
+used to limit access to internal hosts.

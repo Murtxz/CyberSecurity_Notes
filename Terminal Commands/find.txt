@@ -1,0 +1,21 @@
+FIND SYNTAX : find [directory] [options]
+
+example: 
+find . -name "file.txt"	
+find /usr/ex -name "*.txt"	//gets all files ending in txt
+find . -name "*.txt" -exec	//executes a command on the find results 
+find . -name "*.txt" -exec grep -l "PATTERN" {} +
+the empty {} represents the placeholder for find results and + makes it so that command runs
+atleast once.
+
+-user : search files based on the user who owns it.
+-group : serach files based on the group who owns it.
+-size [number]c/b.. : search file with specific size :c to search in bytes and many more 
+options available in the manual
+-iname : makes the filename parameter case insensitive.
+-type [f/d..]: file type : most commonly f and d used. f for file and d for directory.
+-perm [octal no] : searches for file with the permission provided in octal format. 
+
+NOTE:
+use the “find” command with “-type f 2>/dev/null” to redirect errors 
+to “/dev/null” and have a cleaner output (below).

@@ -1,0 +1,6 @@
+The router provides a gateway through which hosts on one network can communicate with hosts on different networks. Each interface on a router is connected to a separate network.
+
+The IPv4 address assigned to the interface identifies which local network is connected directly to it.
+
+Every host on a network must use the router as a gateway to other networks. Therefore, each host must know the IPv4 address of the router interface connected to the network where the host is attached. This address is known as the default gateway address. It can be either statically configured on the host or received dynamically by DHCP.
+

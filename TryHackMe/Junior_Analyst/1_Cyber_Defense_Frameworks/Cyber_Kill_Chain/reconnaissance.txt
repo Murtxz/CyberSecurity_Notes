@@ -1,0 +1,32 @@
+Reconnaissance is the research and planning phase of an attack against a system or victim. Adversaries use this phase to gather information 
+about their target to inform their next steps. This information can include infrastructure details, employee data, business processes, and 
+exposed technologies.
+
+A valuable piece of recon is OSINT (Open-Source Intelligence). With OSINT, adversaries gather insights about their target through publicly 
+available information. Some public sources where OSINT data can be collected from include:
+
+Search engines
+Print and online media
+Social media accounts
+Online forums and blogs
+Online public record databases
+WHOIS and technical data
+
+
+Reconnaissance Types
+
+Passive Recon: This involves having no direct interaction with the target. This may include WHOIS lookups, social media scraping, or reviewing 
+breach data.
+
+Active Recon: This involves direct contact with the target with activities such as social engineering, port scanning, banner grabbing, or 
+probing for open services.
+
+
+The attacker will have a big arsenal of tools available for reconnaissance purposes. Here are some of them:
+
+theHarvester: other than gathering emails, this tool is also capable of gathering names, subdomains, IPs, and URLs using multiple public data 
+sources.
+
+Hunter.io: this is an email hunting tool that will let you obtain contact information associated with the domain.
+
+OSINT Framework: OSINT Framework provides the collection of OSINT tools based on various categories.

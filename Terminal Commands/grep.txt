@@ -1,0 +1,25 @@
+GREP SYNTAX :
+grep [options] PATTERN FILE_NAME
+
+example : grep murtaza names.txt
+will search for murtaza in names.txt
+
+options: 
+grep -i murtaza names.txt to make it case insensitive.
+-v : to search everything except the PATTERN we mentioned.
+-c : to get the no of times the PATTERN is found in the file.
+-w : to get exact match of the PATTERN (otherwise murt will still show the result).
+-n : to print the line no of the PATTERN found in the file.
+grep PATTERN [file1 file2 file3 ...] : to search in multiple files.
+-h : to suppress filename while searching PATTERN in multiple files.
+-e : to search multiple PATTERNS in a file : -(i)e PATTERN1 -(i)e PATTERN2 ....
+ALTERNATIVE command: egrep "PATTERN1 | PATTERN2 | PATTERN3...." FILE1 FILE2 FILE3...
+-l : only returns the filenames which matches the given PATTERN used with multiple files.
+-f [PATTERNS.TXT] : searches for PATTERNS present in PATTERNS.TXT in different files.
+* : searches PATTERN in all of the files in the current directory. used after PATTERN.
+^[PATTERN] : prints the line which starts with PATTERN mentioned after ^ {REGEX}. ex ^100.
+[PATTERN]$ : prints the line which ends with PATTERN mentioned before $ {REGEX}. ex er$.
+-R : to search recursively in a directory : grep -R Murtaza DIRECTORY/
+-q : searches for pattern but doesnt display on the terminal.
+-s : suppresses error codes generated.  
+

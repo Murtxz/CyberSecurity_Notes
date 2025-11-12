@@ -1,0 +1,6 @@
+The requirements to ensure a quick detection and remediation of the threat are commonly grouped into a Service Level Agreement (SLA) - a 
+document signed between the internal SOC team and its company management, or by the managed SOC provider (MSSP) and its customers. The agreement 
+usually requires quick threat detection (measured by MTTD), timely alert acknowledgement by L1 analysts (measured by MTTA), and finally, prompt 
+response to the threat, like isolating the device or securing the breached account (measured by MTTR):
+
+

@@ -1,0 +1,21 @@
+SHELL provides an environment to a user to execute commands and interact with the 
+kernel.
+kernel is like a middleman between the hardware (CPU,RAM,disk,Devices) and the
+softwares which a user uses. it is like a translator and manager.
+
+different types of shell are :
+zsh 
+bash
+fish
+ksh
+sh
+
+to check which shell is being used : echo &0
+to check which other shells are present on your distro : cat /etc/shells
+
+shebang #!/bin/bash tells the script which interpreter to use to execute the commands
+in our case it is bash.
+to run a script : ./script_name.sh   OR  bash script_name.sh   or  /path/script.sh
+NOTE: it needs to have execute permission set to run the script when running with ./
+with bash script_name.sh it is not required.
+

@@ -1,0 +1,16 @@
+#lets take an example variable witha a string:
+var="hello wassupp!!"
+
+#to find length of the string/variable:
+var_len=${#var}
+echo "$var_len"  //output : 15
+
+#To convert to upper and lower case respectively:
+echo "${var^^}"  //uppercase
+echo "${var,,}"	 //lowercase
+
+#to replace a word/string in a variable:
+replace=${var/hello/heyyy} 	//hello will get replaced by heyyy
+
+#to slice a string:
+slice=${var:index:length}

@@ -1,0 +1,10 @@
+so in this level we are given a text file with many strings
+the password was next to the string 'millionth'
+
+so we used the grep command to find the string from the file :
+
+grep millionth data.txt
+
+grep [string] [file_name]
+
+password for level 8 : dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc

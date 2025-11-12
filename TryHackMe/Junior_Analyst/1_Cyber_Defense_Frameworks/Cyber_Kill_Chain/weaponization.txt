@@ -1,0 +1,16 @@
+Malware is a program or software that is designed to damage, disrupt, or gain unauthorized access to a computer.
+
+Exploits are programs or code that take advantage of the vulnerability or flaw in the application or system.
+
+A payload is a malicious code that the attacker runs on the system.
+
+
+In the Weaponization phase, the attacker can adopt the following tactics:
+
+Create an infected Microsoft Office document containing a malicious macros or VBA (Visual Basic for Applications) scripts.
+Create a malicious payload or a very sophisticated worm, implant it on USB drives, and then distribute them in public.
+Set up Command and Control (C2) infrastructure for executing the commands on the victim's machine or deliver more payloads.
+Infect the victim's host with a backdoor, which would provide a way to access the computer system, and bypass the security mechanisms.
+Tailoring phishing templates or OAuth-consent apps to look legitimate and dupe the victim.
+
+

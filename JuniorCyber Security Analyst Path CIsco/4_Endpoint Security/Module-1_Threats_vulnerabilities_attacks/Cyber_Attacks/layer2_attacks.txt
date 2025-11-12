@@ -1,0 +1,15 @@
+Spoofing
+Spoofing, or poisoning, is a type of impersonation attack that takes advantage of a trusted relationship between two systems.
+
+MAC address spoofing occurs when an attacker disguises their device as a valid one on the network and can therefore bypass the authentication 
+process. 
+
+ARP spoofing sends spoofed ARP messages across a LAN. This links an attacker’s MAC address to the IP address of an authorized device on the 
+network.
+
+IP spoofing sends IP packets from a spoofed source address in order to disguise it.
+
+MAC Flooding
+Devices on a network are connected via a network switch by using packet switching to receive and forward data to the destination device. MAC 
+flooding compromises the data transmitted to a device. An attacker floods the network with fake MAC addresses, compromising the security of the 
+network switch

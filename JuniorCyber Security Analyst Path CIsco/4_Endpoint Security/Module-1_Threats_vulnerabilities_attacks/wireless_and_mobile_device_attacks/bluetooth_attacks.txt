@@ -1,0 +1,8 @@
+Due to the limited range of Bluetooth, an attacker must be within range of their target. Here are some ways that they can exploit a target’s 
+device without their knowledge
+
+BLUEJACKING:
+bluejacking uses wireless bluetooth techonology to send unauthorized messages or shocking messages to another bluetooth device.
+
+BLUESNARFING:
+bluesnarfing occurs when an attacker copies information such as emails and contact lists from a target's device using a bluetooth connection.

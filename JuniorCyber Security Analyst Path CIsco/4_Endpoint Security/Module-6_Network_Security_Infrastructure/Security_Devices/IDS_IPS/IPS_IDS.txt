@@ -1,0 +1,56 @@
+When implementing IDS or IPS, it is important to be familiar with the types of systems available, host-based and network-based approaches, the 
+placement of these systems, the role of signature categories, and possible actions that a Cisco IOS router can take when an attack is detected.
+
+IDS and IPS technologies are both deployed as sensors. An IDS or IPS sensor can be in the form of several different devices:
+i)   A router configured with Cisco IOS IPS software
+
+ii)  A device specifically designed to provide dedicated IDS or IPS services
+
+iii) A network module installed in an adaptive security appliance (ASA), switch, or router
+
+iv)  IDS and IPS technologies use signatures to detect patterns in network traffic. A signature is a set of rules that an IDS or IPS uses to detect 
+     malicious activity. Signatures can be used to detect severe breaches of security, to detect common network attacks, and to gather information. 
+     IDS and IPS technologies can detect atomic signature patterns (single-packet) or composite signature patterns (multi-packet).
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+IDS Advantages
+
+An IDS is deployed in offline mode and therefore:
+
+The IDS does not impact network performance. Specifically, it does not introduce latency, jitter, or other traffic flow issues.
+The IDS does not affect network functionality if the sensor fails. It only affects the ability of the IDS to analyze the data.
+
+Disadvantages of an IDS include:
+
+An IDS sensor cannot stop the packets that have triggered an alert and are less helpful in detecting email viruses and automated attacks, such 
+as worms.
+Tuning IDS sensors to achieve expected levels of intrusion detection can be very time-consuming. Users deploying IDS sensor response actions must 
+have a well-designed security policy and a good operational understanding of their IDS deployments.
+An IDS implementation is more vulnerable to network security evasion techniques because it is not inline.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+IPS Advantages
+
+Advantages of an IPS include:
+
+An IPS sensor can be configured to drop the trigger packets, the packets associated with a connection, or packets from a source IP address.
+Because IPS sensors are inline, they can use stream normalization. Stream normalization is a technique used to reconstruct the data stream when 
+the attack occurs over multiple data segments.
+
+Disadvantages of an IPS include:
+
+Because it is deployed inline, errors, failure, and overwhelming the IPS sensor with too much traffic can have a negative effect on network 
+performance.
+An IPS sensor can affect network performance by introducing latency and jitter.
+An IPS sensor must be appropriately sized and implemented so that time-sensitive applications, such as VoIP, are not adversely affected.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Deployment Considerations
+You can deploy both an IPS and an IDS. Using one of these technologies does not negate the use of the other. In fact, IDS and IPS technologies 
+can complement each other.
+
+For example, an IDS can be implemented to validate IPS operation because the IDS can be configured for deeper packet inspection offline. This 
+allows the IPS to focus on fewer but more critical traffic patterns inline.
+
+Deciding which implementation to use is based on the security goals of the organization as stated in their network security policy.

@@ -1,0 +1,9 @@
+so for this level we had to read a file which had spaces in its name:
+"--spaces in this file--" is the name of the file.
+
+to read it :
+
+cat ./--spaces\ in\ this\ file--
+
+thats it
+password for level 3: MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx

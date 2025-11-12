@@ -1,0 +1,30 @@
+SYNTAX:
+if [ condition ]    //the spaces on each side of the bracket are a must
+then
+	code
+else
+	code
+fi
+----------------------------------------------------------------------------
+EX:
+
+if [ $count -eq 10 ]   // -eq means equal to "=", dont forget to use $ for variable
+then
+	echo "the condition is true"
+elif [ $count -ne 9 ]
+then
+	echo "the condition is true and false"
+else
+	echo "the condition is false"
+fi
+---------------------------------------------------------------------------
+you can also use >,<,= but we have to use "(())" after if condition
+EX :
+if (( $count > 9 ))
+then 
+	echo "the condition si true"
+fi
+----------------------------------------------------------------------------
+IMPPP : USE Double square brackets :  [[]]
+these are the enhanced version of the normal square brackets introduced in zsh
+rest of the syntax is same

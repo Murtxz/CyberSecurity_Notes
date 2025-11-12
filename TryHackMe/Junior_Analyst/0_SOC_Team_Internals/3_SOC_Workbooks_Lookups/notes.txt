@@ -1,0 +1,22 @@
+ASSET INVENTORY:
+
+Asset inventory, also called asset lookup, is a list of all computing resources within an organisation's IT environment. Note that while 
+"asset" is a vague term and can also refer to software, hardware, or employees
+
+
+SOC WORKBOOK/PLAYBOOK:
+
+SOC workbook, also called playbook, runbook, or workflow, is a structured document that defines the steps required to investigate and remediate 
+specific threats efficiently and consistently. Since L1 analysts are considered junior specialists and are not expected to triage every possible 
+attack scenario perfectly, senior analysts often prepare workbooks to support their less experienced teammates. L1 analysts are recommended and 
+sometimes even required to triage the alerts precisely according to workbooks to avoid mistakes and streamline the analysis.
+
+
+SOC WORKBOOK STAGES:
+
+the workbook is divided into three logical groups. By following the steps in the correct order, you can guarantee high-quality alert triage and 
+eliminate cases where the verdict is made without enough evidence:
+
+Enrichment: Use Threat Intelligence and identity inventory to get information about the affected user
+Investigation: Using the gathered data and SIEM logs, make your verdict if the login is expected
+Escalation: Escalate the alert to L2 or communicate the login with the user if necessary

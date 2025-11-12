@@ -1,0 +1,39 @@
+Two types of computer firmware exist:
+Basic Input-Output System (BIOS)
+BIOS firmware was created in the early 1980s and works in the same way it did when it was created. As computers evolved, it became difficult for BIOS firmware to support all the new features requested by users.
+
+Unified Extensible Firmware Interface (UEFI)
+UEFI was designed to replace BIOS and support the new features.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+BOOT PROCESS::
+
+In BIOS firmware, the process begins with the BIOS initialization phase. This is when hardware devices are initialized and a power on self-test 
+(POST) is performed to make sure all of these devices are communicating. When the system disk is discovered, the POST ends. The last instruction 
+in the POST is to look for the master boot record (MBR).
+
+The MBR contains a small program that is responsible for locating and loading the operating system. The BIOS executes this code and the 
+operating system starts to load.
+
+In contrast to BIOS firmware, UEFI firmware has a lot of visibility into the boot process. UEFI boots by loading EFI program files, stored 
+as .efi files in a special disk partition, known as the EFI System Partition (ESP).
+
+Note: A computer that uses UEFI stores boot code in the firmware. This helps to increase the security of the computer at boot time because the 
+computer goes directly into protected mode.
+
+Whether the firmware is BIOS or UEFI, after a valid Windows installation is located, the Bootmgr.exe file is run. Bootmgr.exe switches the 
+system from real mode to protected mode so that all of the system memory can be used.
+
+Bootmgr.exe reads the Boot Configuration Database (BCD). The BCD contains any additional code needed to start the computer, along with an 
+indication of whether the computer is coming out of hibernation, or if this is a cold start. If the computer is coming out of hibernation, the 
+boot process continues with Winresume.exe. This allows the computer to read the Hiberfil.sys file which contains the state of the computer when 
+it was put into hibernation.
+
+If the computer is being booted from a cold start, then the Winload.exe file is loaded. The Winload.exe file creates a record of the hardware 
+configuration in the registry. The registry is a record of all of the settings, options, hardware, and software the computer has. The registry 
+will be explored in depth later in this chapter. Winload.exe also uses Kernel Mode Code Signing (KMCS) to make sure that all drivers are 
+digitally signed. This ensures that the drivers are safe to load as the computer starts.
+
+After the drivers have been examined, Winload.exe runs Ntoskrnl.exe which starts the Windows kernel and sets up the HAL. Finally, the Session 
+Manager Subsystem (SMSS) reads the registry to create the user environment, start the Winlogon service, and prepare each user’s desktop as they 
+log on.

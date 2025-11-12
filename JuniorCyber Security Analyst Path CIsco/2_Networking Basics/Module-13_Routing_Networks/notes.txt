@@ -1,0 +1,7 @@
+When a source device sends a packet to a remote destination device, then the help of routers and routing is needed. Routing is the process of identifying the best path to a destination.
+
+routers make their forwarding decision based on the Layer 3 IP address.
+
+Routers move information between local and remote networks. To do this, routers must use routing tables to store information. Routing tables are not concerned with the addresses of individual hosts. Routing tables contain the addresses of networks, and the best path to reach those networks
+
+

@@ -1,0 +1,27 @@
+To test connectivity to another host on a network, an echo request is sent to the host address using the ping command. If the host at the 
+specified address receives the echo request, it responds with an echo reply. As each echo reply is received, ping provides feedback on the 
+time between when the request was sent and when the reply was received. This can be a measure of network performance.
+
+PING LOOPBACK:
+
+Ping can be used to test the internal configuration of IPv4 or IPv6 on the local host. To perform this test, ping the local loopback address of 
+127.0.0.1 for IPv4 (::1 for IPv6).
+
+A response from 127.0.0.1 for IPv4, or ::1 for IPv6, indicates that IP is properly installed on the host. This response comes from the network 
+layer. This response is not, however, an indication that the addresses, masks, or gateways are properly configured. Nor does it indicate 
+anything about the status of the lower layer of the network stack. This simply tests IP down through the network layer of IP. An error 
+message indicates that TCP/IP is not operational on the host.
+
+
+PING DEFAULT GATEWAY:
+
+You can also use ping to test the ability of a host to communicate on the local network. This is generally done by pinging the IP address of 
+the default gateway of the host. A successful ping to the default gateway indicates that the host and the router interface serving as the 
+default gateway are both operational on the local network.
+
+
+PING REMOTE HOST:
+
+Ping can also be used to test the ability of a local host to communicate across an internetwork. The local host can ping an operational IPv4 
+host of a remote network, as shown in the figure. The router uses its IP routing table to forward the packets
+

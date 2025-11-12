@@ -1,0 +1,16 @@
+Windows Management Instrumentation (WMI) is used to manage remote computers. It can retrieve information about computer components, hardware and 
+software statistics, and monitor the health of remote computers. To open the WMI control from the Control Panel, double-click Administrative 
+Tools > Computer Management to open the Computer Management window, expand the Services and Applications tree and right-click the WMI Control 
+icon > Properties.
+
+These are the four tabs in the WMI Control Properties window:
+
+General - Summary information about the local computer and WMI
+Backup/Restore - Allows manual backup of statistics gathered by WMI
+Security - Settings to configure who has access to different WMI statistics
+Advanced - Settings to configure the default namespace for WMI
+
+
+Some attacks today use WMI to connect to remote systems, modify the registry, and run commands. WMI helps them to avoid detection because it is 
+common traffic, most often trusted by the network security devices and the remote WMI commands do not usually leave evidence on the remote host. 
+Because of this, WMI access should be strictly limited.

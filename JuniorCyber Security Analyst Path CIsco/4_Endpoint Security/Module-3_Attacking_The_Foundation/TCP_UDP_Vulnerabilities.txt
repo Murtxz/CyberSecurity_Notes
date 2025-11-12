@@ -1,0 +1,26 @@
+TCP ATTACKS:
+
+TCP SYN Flood Attack
+The TCP SYN Flood attack exploits the TCP three-way handshake. The figure shows a threat actor continually sending TCP SYN session request 
+packets with a randomly spoofed source IP address to a target. The target device replies with a TCP SYN-ACK packet to the spoofed IP address 
+and waits for a TCP ACK packet. Those responses never arrive. Eventually the target host is overwhelmed with half-open TCP connections, and TCP 
+services are denied to legitimate users.
+
+TCP Reset Attack:
+A threat actor could do a TCP reset attack and send a spoofed packet containing a TCP RST to one or both endpoints.
+
+TCP Session Hijacking:
+TCP session hijacking is another TCP vulnerability. Although difficult to conduct, a threat actor takes over an already-authenticated host as it 
+communicates with the target. The threat actor must spoof the IP address of one host, predict the next sequence number, and send an ACK to the 
+other host. If successful, the threat actor could send, but not receive, data from the target device
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+UDP ATTACKS:
+
+UDP Flood Attacks
+You are more likely to see a UDP flood attack. In a UDP flood attack, all the resources on a network are consumed. The threat actor must use a 
+tool like UDP Unicorn or Low Orbit Ion Cannon. These tools send a flood of UDP packets, often from a spoofed host, to a server on the subnet. 
+The program will sweep through all the known ports trying to find closed ports. This will cause the server to reply with an ICMP port 
+unreachable message. Because there are many closed ports on the server, this creates a lot of traffic on the segment, which uses up most of the 
+bandwidth. The result is very similar to a DoS attack.

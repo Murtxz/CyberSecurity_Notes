@@ -1,0 +1,31 @@
+Communicate the issue
+Communication creates transparency, which is critical in this type of situation.
+
+Internally, all employees should be informed and a clear call to action communicated.
+
+Externally, all clients should be informed through direct communication and official announcements.
+
+
+Be sincere and accountable
+Respond to the breach in an honest and genuine way, taking responsibility where the organization is at fault.
+
+
+Provide the details
+Be open and explain why the breach took place and what information was compromised. Organizations are generally expected to take care of any client costs associated with identity theft services required as a result of a security breach.
+
+
+Find the cause
+Take steps to understand what caused and facilitated the breach. This may involve hiring forensics experts to research and find out the details.
+
+
+Apply lessons learned
+Make sure that any lessons learned from forensic investigations are applied to prevent similar breaches from happening in the future.
+
+
+Check, and check again
+Attackers will often attempt to leave a backdoor to facilitate future breaches. To prevent this from happening, make sure that all systems are clean, no backdoors are installed and nothing else has been compromised.
+
+
+Educate!
+Raise awareness, train and educate employees, partners and clients on how to prevent future breaches.
+

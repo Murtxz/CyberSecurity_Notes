@@ -1,0 +1,43 @@
+It used to be that corporate users accessed text-based email from a corporate server. The corporate server was on a workstation that was 
+protected by the company’s firewall. Today, HTML messages are accessed from many different devices that are often not protected by the 
+company’s firewall. HTML allows more attacks because of the amount of access that can sometimes bypass different security layers.
+
+The following are examples of email threats:
+
+Attachment-based attacks
+Threat actors embed malicious content in business files such as an email from the IT department. Legitimate users open malicious content. 
+Malware is used in broad attacks often targeting a specific business vertical to seem legitimate, enticing users working in that vertical to 
+open attachments, or click embedded links.
+
+Email spoofing
+Threat actors create email messages with a forged sender address that is meant to fool the recipient into providing money or sensitive 
+information. For example, a bank sends you an email asking you to update your credentials. When this email displays the identical bank logo as 
+mail you have previously opened that was legitimate, it has a higher chance of being opened, having attachments opened and links clicked. The 
+spoofed email may even ask you to verify your credentials so that the bank is assured that you are you, exposing your login information.
+
+Spam email
+Threat actors send unsolicited email containing advertisements or malicious files. This type of email is sent most often to solicit a response, 
+telling the threat actor that the email is valid and a user has opened the spam.
+
+Open mail relay server
+Threat actors take advantage of enterprise servers that are misconfigured as open mail relays to send large volumes of spam or malware to 
+unsuspecting users. The open mail relay is an SMTP server that allows anybody on the internet to send mail. Because anyone can use the server, 
+they are vulnerable to spammers and worms. Very large volumes of spam can be sent by using an open mail relay. It is important that corporate 
+email servers are never set up as an open relay. This will considerably reduce the amount of unsolicited emails.
+
+Homoglyphs
+Threat actors can use text characters that are very similar or even identical to legitimate text characters. For example, it can be difficult 
+to distinguish between an O (upper case letter O) and a 0 (number zero) or a l (lower case “L”) and a 1 (number one). These can be used in 
+phishing emails to make them look very convincing. In DNS, these characters are very different from the real thing. When the DNS record is 
+searched, a completely different URL is found when the link with the homoglyph is used in the search.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+PREVENTION:
+
+Just like any other service that is listening to a port for incoming connections, SMTP servers also may have vulnerabilities. Always keep SMTP 
+software up to date with security and software patches and updates. To further prevent threat actors from completing their task of fooling the 
+end user, implement countermeasures. Use a security appliance specific to email such as the Cisco Email Security Appliance. This will help to 
+detect and block many known types of threats such as phishing, spam, and malware. Also, educate the end user. When attacks make it by the 
+security measures in place, and they will sometimes, the end user is the last line of defense. Teach them how to recognize spam, phishing 
+attempts, suspicious links and URLs, homoglyphs, and to never open suspicious attachments.

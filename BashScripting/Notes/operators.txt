@@ -1,0 +1,8 @@
+-eq //equal to (for numeric values)   to compare strings use "=="
+-ne //not equal to
+-gt //greater than
+-ge //greater than or equal to
+-lt //less than
+-le //less than or equal to
+ && //conditional AND 
+ || //conditional OR

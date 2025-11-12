@@ -1,0 +1,19 @@
+Lattice-based encryption
+Lattice-based encryption uses multidimensional geometric structures to encrypt 
+data, creating a puzzle that is challenging for even quantum computers to solve.
+
+
+Hash-based encryption
+Hash-based encryption transforms data into a character string by using a hash 
+function. The result is a unique output that is difficult to reverse 
+engineer, even for quantum computers.
+
+
+Multivariate encryption
+Multivariate encryption uses several different math equations and variables at 
+the same time. This approach is highly complex and tough for quantum computers 
+to crack.
+
+Code-based encryption
+transforms data into encoded messages that are difficult to decode without the
+correct algorithm, even for quantum computers.

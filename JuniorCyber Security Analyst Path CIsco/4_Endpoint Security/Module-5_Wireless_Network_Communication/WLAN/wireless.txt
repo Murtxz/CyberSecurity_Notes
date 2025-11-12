@@ -1,0 +1,26 @@
+WLANs use Radio Frequencies (RF) instead of cables at the physical layer and MAC sublayer of the data link layer. WLANs share a similar origin 
+with Ethernet LANs. The IEEE has adopted the 802 LAN/MAN portfolio of computer network architecture standards. The two dominant 802 working 
+groups are 802.3 Ethernet, which defined Ethernet for wired LANs, and 802.11 which defined Ethernet for WLANs. There are important differences 
+between the two.
+
+WLANs connect clients to the network through a wireless access point (AP) or wireless router, instead of an Ethernet switch.
+WLANs connect mobile devices that are often battery powered, as opposed to plugged-in LAN devices. Wireless NICs tend to reduce the battery 
+life of a mobile device.
+WLANs support hosts that contend for access on the RF media (frequency bands). 802.11 prescribes collision-avoidance (CSMA/CA) instead of 
+collision-detection (CSMA/CD) for media access to proactively avoid collisions within the media.
+WLANs use a different frame format than wired Ethernet LANs. WLANs require additional information in the Layer 2 header of the frame.
+WLANs raise more privacy issues because radio frequencies can reach outside the facility.
+
+
+All 802.11 wireless frames contain the following fields:
+
+Frame Control - This identifies the type of wireless frame and contains subfields for protocol version, frame type, address type, power 
+management, and security settings.
+Duration - This is typically used to indicate the remaining duration needed to receive the next frame transmission.
+Address1 - This usually contains the MAC address of the receiving wireless device or AP.
+Address2 - This usually contains the MAC address of the transmitting wireless device or AP.
+Address3 - This sometimes contains the MAC address of the destination, such as the router interface (default gateway) to which the AP is attached.
+Sequence Control - This contains information to control sequencing and fragmented frames.
+Address4 - This usually missing because it is used only in ad hoc mode.
+Payload - This contains the data for transmission.
+FCS - This is used for Layer 2 error control.

@@ -1,0 +1,58 @@
+Constant vigilance and ongoing education are required to defend your network against attack. The following are best practices for securing a 
+network:
+
+Develop a written security policy for the company.
+Educate employees about the risks of social engineering, and develop strategies to validate identities over the phone, via email, or in person.
+Control physical access to systems.
+Use strong passwords and change them often.
+Encrypt and password-protect sensitive data.
+Implement security hardware and software such as firewalls, intrusion prevention systems (IPS), virtual private network (VPN) devices, 
+antivirus software, and content filtering.
+
+Perform backups and test the backed-up files on a regular basis.
+Shut down unnecessary services and ports.
+Keep patches up-to-date by installing them weekly or daily, if possible, to prevent buffer overflow and privilege escalation attacks.
+Perform security audits to test the network.
+
+
+
+MITIGATING MALWARE:
+One way of mitigating virus and Trojan horse attacks is antivirus software. Antivirus software helps prevent hosts from getting infected and 
+spreading malicious code. It requires much more time to clean up infected computers than it does to maintain up-to-date antivirus software and 
+antivirus definitions on the same machines.
+
+
+MITIGATING WORMS:
+Worms are more network-based than viruses. Worm mitigation requires diligence and coordination on the part of network security professionals.
+
+As shown in the figure, the response to a worm attack can be broken down into four phases: containment, inoculation, quarantine, and treatment.
+
+Containment
+The containment phase involves limiting the spread of a worm infection to areas of the network that are already affected. This requires 
+compartmentalization and segmentation of the network to slow down or stop the worm and to prevent currently infected hosts from targeting and 
+infecting other systems. Containment requires using both outgoing and incoming ACLs on routers and firewalls at control points within the network.
+
+Inoculation
+The inoculation phase runs parallel to or subsequent to the containment phase. During the inoculation phase, all uninfected systems are patched 
+with the appropriate vendor patch. The inoculation process further deprives the worm of any available targets.
+
+Quarantine
+The quarantine phase involves tracking down and identifying infected machines within the contained areas and disconnecting, blocking, or 
+removing them. This isolates these systems appropriately for the treatment phase.
+
+Treatment
+The treatment phase involves actively disinfecting infected systems. This can involve terminating the worm process, removing modified files or 
+system settings that the worm introduced, and patching the vulnerability the worm used to exploit the system. Alternatively, in more severe 
+cases, the system may need to be reinstalled to ensure that the worm and its by-products are removed.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+Reconnaissance attacks can be mitigated in several ways, including the following:
+
+Implementing authentication to ensure proper access.
+Using encryption to render packet sniffer attacks useless.
+Using anti-sniffer tools to detect packet sniffer attacks.
+Implementing a switched infrastructure.
+Using a firewall and IPS.
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+

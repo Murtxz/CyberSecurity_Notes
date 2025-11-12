@@ -1,0 +1,33 @@
+BASH SCRIPTING
+basic body syntax:
+#! [SHELL PATH]
+
+Statements
+------------------------------------------------------
+example :
+#! /usr/bin/zsh
+echo "hello world."
+------------------------------------------------------
+REDIRECTING OUTPUT
+to send output to a file : echo "text" > filename
+to append output	 : echo "text" >>filename
+to send text written in terminal to file: cat > filename.txt, press ^d after ur done
+------------------------------------------------------
+COMMENTS : #write anything here (singleline comment)
+FOR MULTILINE:
+: ' comments
+    comments 
+    comments '
+(the colon is a part of the comment).
+------------------------------------------------------
+to store a commands output in a variable :
+ex: HOSTNAME=$(hostname)
+HOSTNAME is the variable and hostname is the command.
+--------------------------------------------------------
+constant variable : readonly variable_name=value //just add "readonly" before the name
+-------------------------------------------------------------------------------------
+
+to execute a command and display its output in bash script:
+$(command) EX: $(cat file_name.txt)
+-----------------------------------------------------------------------------------
+

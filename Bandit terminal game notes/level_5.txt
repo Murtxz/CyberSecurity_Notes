@@ -1,0 +1,20 @@
+this level was a bit trickier and requires good knowledge about the find command
+with multiple parameters it seems basic but we have to do a lot of research about
+each command although it seems a very basic command, gotta read the manual properly
+and should know how to use every parameter.
+
+the challenge was to locate a file from a number of folders with the following
+conditions:
+it is human readable
+it is not execuatble
+it is 1033 bytes big
+
+the command to find it was :
+find . -type f -size 1033c ! -executable
+
+"." means start finding from the current directory
+-type f means the type is a file
+-size 1033c indicates the size of the file c represents the file size in bytes
+! -executable indicates the file shouldnt be an executable file 
+
+the password for level 6 is HWasnPhtq9AVKe0dmk45nxy20cvUa6EG

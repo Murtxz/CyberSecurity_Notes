@@ -1,0 +1,4 @@
+You can pick any APT (Advanced Persistent Threat Groups) as another exercise. A good place to look at would be Rapid7 Advanced Persistent 
+Threat Groups. When you have determined the APT Group you want to research - find their indicators and ask yourself: " What can I do or what 
+detection rules and approach can I create to detect the adversary's activity?", and "Where does this activity or detection fall on the 
+Pyramid of Pain?”

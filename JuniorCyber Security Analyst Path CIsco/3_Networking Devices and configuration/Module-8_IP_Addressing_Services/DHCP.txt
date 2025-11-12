@@ -1,0 +1,11 @@
+The Dynamic Host Configuration Protocol (DHCP) for IPv4 service automates the assignment of IPv4 addresses, subnet masks, gateways, and other 
+IPv4 networking parameters. This is referred to as dynamic addressing. The alternative to dynamic addressing is static addressing. When 
+using static addressing, the network administrator manually enters IP address information on hosts.
+
+DHCP can allocate IP addresses for a configurable period of time, called a lease period. The lease period is an important DHCP setting, When 
+the lease period expires or the DHCP server gets a DHCPRELEASE message the address is returned to the DHCP pool for reuse. Users can freely 
+move from location to location and easily re-establish network connections through DHCP.
+
+DHCP for IPv6 (DHCPv6) provides similar services for IPv6 clients. One important difference is that DHCPv6 does not provide a default gateway 
+address. This can only be obtained dynamically from the Router Advertisement message of the router.
+

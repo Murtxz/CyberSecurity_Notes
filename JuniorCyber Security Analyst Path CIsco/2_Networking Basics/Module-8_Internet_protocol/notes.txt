@@ -1,0 +1,21 @@
+IPv4:
+the 32 bits are grouped into four 8-bit bytes called octets like this:
+
+11010001.10100101.11001000.00000001
+
+That's better, but still difficult to read. That's why we convert each octet into 
+its decimal value, separated by a decimal point or period. The above 
+binary IPv4 becomes this dotted-decimal representation:
+
+209.165.200.1
+-----------------------------------------------
+Network Segmentation:
+As an example, there is a host with an IPv4 address 192.168.5.11 with a subnet 
+mask of 255.255.255.0. The first three octets, (192.168.5), identify the 
+network portion of the address, and the last octet, (11) identifies the host. 
+This is known as hierarchical addressing because the network portion indicates 
+the network on which each unique host address is located. Routers only need to 
+know how to reach each network, rather than needing to know the location of 
+each individual host.
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,24 @@
+free                           
+               total        used        free      shared  buff/cache   available
+Mem:        15754852     3534156    10338416      875592     3082772    12220696
+Swap:        2372604           0     2372604
+
+ Fri 17 Oct - 12:15  ~ 
+ @murtxz  free -h
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       3.4Gi       9.8Gi       911Mi       3.0Gi        11Gi
+Swap:          2.3Gi          0B       2.3Gi
+
+ Fri 17 Oct - 12:16  ~ 
+ @murtxz  free -mt
+               total        used        free      shared  buff/cache   available
+Mem:           15385        3345       10201         751        2907       12040
+Swap:           2316           0        2316
+Total:         17702        3345       12518
+
+free -mt | grep "Total"                            
+Total:         17702        3393       12467
+
+free -mt | grep "Total" | awk '{print $4}'
+12496
+

@@ -1,0 +1,14 @@
+DELIVERY OPTIONS:
+
+Phishing email: after conducting the reconnaissance and determining the targets for the attack, the malicious actor could craft a malicious 
+email that would target either a specific person (spear phishing attack) or multiple people in the company. The email would contain a malicious 
+link or email attachment that would result into a compromise.
+
+USB drops offer the attacker a physical delivery medium into public places like coffee shops, car parks, or on the street. An attacker might 
+decide to conduct a sophisticated USB Drop Attack by printing the company's logo on the USB drives and mailing them to the company while 
+pretending to be a customer sending the USB devices as a gift.
+
+Watering hole attacks are targeted and designed to aim at a specific group of people by compromising the website they are usually visiting, 
+redirecting them to a malicious website of the attacker's choice or creation. Victims would unintentionally download malware or a malicious 
+application to their computer, resulting in a drive-by download. An example can be a malicious pop-up asking to download a fake Browser 
+extension.

@@ -1,0 +1,6 @@
+Subnetting reduces overall network traffic and improves network performance. 
+It also enables an administrator to implement security policies such 
+as which subnets are allowed or not allowed to communicate together. Another 
+reason is that it reduces the number of devices affected by abnormal broadcast 
+traffic due to misconfigurations, hardware/software problems, or malicious intent.
+

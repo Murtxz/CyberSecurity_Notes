@@ -1,0 +1,7 @@
+Risk management is the formal process of continuously identifying and assessing 
+risk in an effort to reduce the impact of threats and vulnerabilities. 
+You cannot eliminate risk completely but you can determine acceptable levels by 
+weighing up the impact of a threat with the cost of implementing controls to 
+mitigate it. The cost of a control should never be more than the value of the 
+asset you are protecting.
+
